@@ -1,0 +1,3362 @@
+[
+  {
+    "id": "r64",
+    "category": "intimacy",
+    "greek": "Κάνουμε έρωτα",
+    "translit": "كانومي إيروتا",
+    "arabic": "نمارس الحب"
+  },
+  {
+    "id": "r65",
+    "category": "intimacy",
+    "greek": "Κάνω σεξ",
+    "translit": "كانو سيكس",
+    "arabic": "أمارس الجنس"
+  },
+  {
+    "id": "r66",
+    "category": "intimacy",
+    "greek": "Θέλω να σε αγγίξω παντού",
+    "translit": "ثيلو نا سي أنغيكسو باندو",
+    "arabic": "أريد أن ألمسكِ في كل مكان"
+  },
+  {
+    "id": "r67",
+    "category": "intimacy",
+    "greek": "Πιο αργά",
+    "translit": "بيو أرغا",
+    "arabic": "أبطأ"
+  },
+  {
+    "id": "r68",
+    "category": "intimacy",
+    "greek": "Πιο βαθιά",
+    "translit": "بيو فاثيا",
+    "arabic": "أعمق"
+  },
+  {
+    "id": "r69",
+    "category": "intimacy",
+    "greek": "Πιο γρήγορα",
+    "translit": "بيو غريكورا",
+    "arabic": "أسرع"
+  },
+  {
+    "id": "r70",
+    "category": "intimacy",
+    "greek": "Μην σταματάς",
+    "translit": "مين ستاماتاس",
+    "arabic": "لا تتوقفي"
+  },
+  {
+    "id": "r71",
+    "category": "intimacy",
+    "greek": "Είναι τέλειο έτσι",
+    "translit": "إيني تيليو إتسي",
+    "arabic": "هكذا مثالي"
+  },
+  {
+    "id": "r72",
+    "category": "intimacy",
+    "greek": "Θέλεις να δοκιμάσουμε κάτι άλλο;",
+    "translit": "ثيليس نا ذوكيماسومي كاتي ألو؛",
+    "arabic": "هل تريدين أن نجرب شيئاً آخر؟"
+  },
+  {
+    "id": "r73",
+    "category": "intimacy",
+    "greek": "Κρεβατοκάμαρα",
+    "translit": "كريفاتوكامارا",
+    "arabic": "غرفة النوم"
+  },
+  {
+    "id": "r74",
+    "category": "intimacy",
+    "greek": "Σεντόνια",
+    "translit": "سيندونيا",
+    "arabic": "ملاءات السرير"
+  },
+  {
+    "id": "r75",
+    "category": "intimacy",
+    "greek": "Γυμνός / Γυμνή",
+    "translit": "غيموس / غيميني",
+    "arabic": "عارٍ / عارية"
+  },
+  {
+    "id": "r76",
+    "category": "intimacy",
+    "greek": "Ξεντύνομαι",
+    "translit": "كسندينومي",
+    "arabic": "أخلع ملابسي"
+  },
+  {
+    "id": "r77",
+    "category": "intimacy",
+    "greek": "Γδύνω σε",
+    "translit": "غدينو سي",
+    "arabic": "أخلع ملابسكِ"
+  },
+  {
+    "id": "r78",
+    "category": "intimacy",
+    "greek": "Χαϊδεύω",
+    "translit": "خاذيفيو",
+    "arabic": "ألمس / أداعب"
+  },
+  {
+    "id": "r79",
+    "category": "intimacy",
+    "greek": "Φιλάω στο στόμα",
+    "translit": "فيلاو ستو ستوما",
+    "arabic": "أقبّل على الفم"
+  },
+  {
+    "id": "r80",
+    "category": "intimacy",
+    "greek": "Φιλάω το λαιμό σου",
+    "translit": "فيلاو تو ليمو سو",
+    "arabic": "أقبّل رقبتكِ"
+  },
+  {
+    "id": "r81",
+    "category": "intimacy",
+    "greek": "Στήθος / Στήθη",
+    "translit": "ستيثوس / ستيثي",
+    "arabic": "صدر / ثديان"
+  },
+  {
+    "id": "r82",
+    "category": "intimacy",
+    "greek": "Οπίσθια",
+    "translit": "أوبيثيا",
+    "arabic": "مؤخرة"
+  },
+  {
+    "id": "r83",
+    "category": "intimacy",
+    "greek": "Σεξουαλική επιθυμία",
+    "translit": "سيكسواليكي إبيثيميا",
+    "arabic": "رغبة جنسية"
+  },
+  {
+    "id": "r84",
+    "category": "intimacy",
+    "greek": "Οργασμός",
+    "translit": "أورغازموس",
+    "arabic": "نشوة / ذروة"
+  },
+  {
+    "id": "r85",
+    "category": "intimacy",
+    "greek": "Προκαταρκτικά",
+    "translit": "بروكاتاركتيكا",
+    "arabic": "تمهيد / مداعبة أولية"
+  },
+  {
+    "id": "r86",
+    "category": "intimacy",
+    "greek": "Στάση",
+    "translit": "ستاسي",
+    "arabic": "وضعية"
+  },
+  {
+    "id": "r87",
+    "category": "intimacy",
+    "greek": "Από πάνω",
+    "translit": "أبو بانو",
+    "arabic": "في الأعلى"
+  },
+  {
+    "id": "r88",
+    "category": "intimacy",
+    "greek": "Από πίσω",
+    "translit": "أبو بيسو",
+    "arabic": "من الخلف"
+  },
+  {
+    "id": "r89",
+    "category": "intimacy",
+    "greek": "Τελειώνω",
+    "translit": "تيليونو",
+    "arabic": "أصل إلى الذروة / أنتهي"
+  },
+  {
+    "id": "r90",
+    "category": "intimacy",
+    "greek": "Προφυλακτικό",
+    "translit": "بروفولاكتيكو",
+    "arabic": "واقٍ ذكري"
+  },
+  {
+    "id": "r91",
+    "category": "intimacy",
+    "greek": "Αντισύλληψη",
+    "translit": "أنديسيليبسي",
+    "arabic": "منع الحمل"
+  },
+  {
+    "id": "r92",
+    "category": "intimacy",
+    "greek": "Γύρνα μπρούμυτα",
+    "translit": "غيرنا بروميتا",
+    "arabic": "استلقي على بطنكِ"
+  },
+  {
+    "id": "r93",
+    "category": "intimacy",
+    "greek": "Έλα πάνω μου",
+    "translit": "إيلا بانو مو",
+    "arabic": "تعالي فوقي"
+  },
+  {
+    "id": "r94",
+    "category": "intimacy",
+    "greek": "Αγκάλιασέ με πιο σφιχτά",
+    "translit": "أنكالياسي مي بيو سفيختا",
+    "arabic": "عانقني بقوة أكبر"
+  },
+  {
+    "id": "r95",
+    "category": "intimacy",
+    "greek": "Φίλησέ με εδώ",
+    "translit": "فيليسي مي إذو",
+    "arabic": "قبّلني هنا"
+  },
+  {
+    "id": "r96",
+    "category": "intimacy",
+    "greek": "Φίλησε τα χείλη μου",
+    "translit": "فيليسي تا خيلي مو",
+    "arabic": "قبّل شفتيّ"
+  },
+  {
+    "id": "r97",
+    "category": "intimacy",
+    "greek": "Φίλησε την πλάτη μου",
+    "translit": "فيليسي تين بلاتي مو",
+    "arabic": "قبّل ظهري"
+  },
+  {
+    "id": "r98",
+    "category": "intimacy",
+    "greek": "Φίλησε τους ώμους μου",
+    "translit": "فيليسي توس أوموس مو",
+    "arabic": "قبّل كتفيّ"
+  },
+  {
+    "id": "r99",
+    "category": "intimacy",
+    "greek": "Δάγκωσε ελαφρά το χείλος μου",
+    "translit": "ذانكوسي إلافرا تو خيلوس مو",
+    "arabic": "عضّ شفتي برفق"
+  },
+  {
+    "id": "r100",
+    "category": "intimacy",
+    "greek": "Ψιθύρισέ μου στο αυτί",
+    "translit": "بسثيريسي مو ستو أفتي",
+    "arabic": "اهمس في أذني"
+  },
+  {
+    "id": "r101",
+    "category": "intimacy",
+    "greek": "Κλείσε την πόρτα",
+    "translit": "كليسي تين بورتا",
+    "arabic": "أغلق الباب"
+  },
+  {
+    "id": "r102",
+    "category": "intimacy",
+    "greek": "Σβήσε το φως",
+    "translit": "سفيسي تو فوس",
+    "arabic": "أطفئ النور"
+  },
+  {
+    "id": "r103",
+    "category": "intimacy",
+    "greek": "Άφησε ανοιχτό το φωτιστικό",
+    "translit": "أفيسي أنيختو تو فوتيستيكو",
+    "arabic": "اترك الإضاءة الخافتة مفتوحة"
+  },
+  {
+    "id": "r104",
+    "category": "intimacy",
+    "greek": "Βγάλε τα ρούχα σου",
+    "translit": "فغالي تا روخا سو",
+    "arabic": "اخلع ملابسك"
+  },
+  {
+    "id": "r105",
+    "category": "intimacy",
+    "greek": "Θέλω να σε δω γυμνή",
+    "translit": "ثيلو نا سي ذو غيميني",
+    "arabic": "أريد أن أراكِ عارية"
+  },
+  {
+    "id": "r106",
+    "category": "intimacy",
+    "greek": "Θέλω να με δεις γυμνό",
+    "translit": "ثيلو نا مي ذيس غيمو",
+    "arabic": "أريد أن تراني عارياً"
+  },
+  {
+    "id": "r107",
+    "category": "intimacy",
+    "greek": "Ακούμπησε το σώμα σου πάνω μου",
+    "translit": "أكوبيسي تو سوما سو بانو مو",
+    "arabic": "الصق جسدك بجسدي"
+  },
+  {
+    "id": "r108",
+    "category": "intimacy",
+    "greek": "Δέρμα με δέρμα",
+    "translit": "ذيرما مي ذيرما",
+    "arabic": "جلد على جلد"
+  },
+  {
+    "id": "r109",
+    "category": "intimacy",
+    "greek": "Μασάζ σε όλο το σώμα",
+    "translit": "مازاز سي أولو تو سوما",
+    "arabic": "تدليك لكامل الجسم"
+  },
+  {
+    "id": "r110",
+    "category": "intimacy",
+    "greek": "Κάνε μου μασάζ στην πλάτη",
+    "translit": "كاني مو مازاز ستين بلاتي",
+    "arabic": "دلّك ظهري"
+  },
+  {
+    "id": "r111",
+    "category": "intimacy",
+    "greek": "Κάνε μου μασάζ στα πόδια",
+    "translit": "كاني مو مازاز ستا بوذيا",
+    "arabic": "دلّك قدميّ"
+  },
+  {
+    "id": "r112",
+    "category": "intimacy",
+    "greek": "Πάρε με αγκαλιά στο κρεβάτι",
+    "translit": "باري مي أنكاليا ستو كريفاتي",
+    "arabic": "خذني في حضنك على السرير"
+  },
+  {
+    "id": "r113",
+    "category": "intimacy",
+    "greek": "Ξάπλωσε δίπλα μου",
+    "translit": "كسابلوسي ذيبلا مو",
+    "arabic": "استلقِ بجانبي"
+  },
+  {
+    "id": "r114",
+    "category": "intimacy",
+    "greek": "Γύρνα στο πλάι",
+    "translit": "غيرنا ستو بلاي",
+    "arabic": "استدر على جنبك"
+  },
+  {
+    "id": "r115",
+    "category": "intimacy",
+    "greek": "Γύρνα ανάσκελα",
+    "translit": "غيرنا أناسكيلا",
+    "arabic": "استلقِ على ظهرك"
+  },
+  {
+    "id": "r116",
+    "category": "intimacy",
+    "greek": "Κοίτα με στα μάτια",
+    "translit": "كيتا مي ستا ماتيا",
+    "arabic": "انظر في عينيّ"
+  },
+  {
+    "id": "r117",
+    "category": "intimacy",
+    "greek": "Μη μιλάς, απλώς νιώσε το",
+    "translit": "مي ميلاس، أبلوس نيوسي تو",
+    "arabic": "لا تتكلم، فقط اشعر به"
+  },
+  {
+    "id": "r118",
+    "category": "intimacy",
+    "greek": "Με τρελαίνεις",
+    "translit": "مي تريلنيس",
+    "arabic": "تجننني"
+  },
+  {
+    "id": "r119",
+    "category": "intimacy",
+    "greek": "Με φτιάχνεις",
+    "translit": "مي فتياخنيس",
+    "arabic": "تثيرني"
+  },
+  {
+    "id": "r120",
+    "category": "intimacy",
+    "greek": "Είμαι έτοιμος",
+    "translit": "إيمي إتيموس",
+    "arabic": "أنا مستعد (للمذكر)"
+  },
+  {
+    "id": "r121",
+    "category": "intimacy",
+    "greek": "Είμαι έτοιμη",
+    "translit": "إيمي إتيمي",
+    "arabic": "أنا مستعدة (للمؤنث)"
+  },
+  {
+    "id": "r122",
+    "category": "intimacy",
+    "greek": "Είσαι έτοιμη;",
+    "translit": "إيسي إتيمي؛",
+    "arabic": "هل أنتِ مستعدة؟"
+  },
+  {
+    "id": "r123",
+    "category": "intimacy",
+    "greek": "Αισθάνεσαι καλά;",
+    "translit": "إسثانيسي كالا؛",
+    "arabic": "هل تشعرين بالارتياح؟"
+  },
+  {
+    "id": "r124",
+    "category": "intimacy",
+    "greek": "Μήπως είναι πολύ δυνατό;",
+    "translit": "ميبوس إيني بولي ذيناتو؛",
+    "arabic": "هل هو قوي جداً؟"
+  },
+  {
+    "id": "r125",
+    "category": "intimacy",
+    "greek": "Μήπως πονάει;",
+    "translit": "ميبوس بوناي؛",
+    "arabic": "هل يؤلم؟"
+  },
+  {
+    "id": "r126",
+    "category": "intimacy",
+    "greek": "Σταμάτα αν σε πονάει",
+    "translit": "ستاماتا أن سي بوناي",
+    "arabic": "توقف إن كان يؤلمك"
+  },
+  {
+    "id": "r127",
+    "category": "intimacy",
+    "greek": "Συνέχισε έτσι",
+    "translit": "سينيخيسي إتسي",
+    "arabic": "استمر هكذا"
+  },
+  {
+    "id": "r128",
+    "category": "intimacy",
+    "greek": "Μην το σταματήσεις",
+    "translit": "مين تو ستاماتيس",
+    "arabic": "لا توقفه"
+  },
+  {
+    "id": "r129",
+    "category": "intimacy",
+    "greek": "Πιάσε με από τη μέση",
+    "translit": "بياسي مي أبو تي ميسي",
+    "arabic": "أمسكني من خصري"
+  },
+  {
+    "id": "r130",
+    "category": "intimacy",
+    "greek": "Πιάσε τα χέρια μου",
+    "translit": "بياسي تا خريا مو",
+    "arabic": "أمسك يديّ"
+  },
+  {
+    "id": "r131",
+    "category": "intimacy",
+    "greek": "Σήκωσε λίγο τους γοφούς σου",
+    "translit": "سيكوسي ليغو توس غوفوس سو",
+    "arabic": "ارفع وركيك قليلاً"
+  },
+  {
+    "id": "r132",
+    "category": "intimacy",
+    "greek": "Άνοιξε τα πόδια σου",
+    "translit": "أنيكسي تا بوذيا سو",
+    "arabic": "افتح ساقيك"
+  },
+  {
+    "id": "r133",
+    "category": "intimacy",
+    "greek": "Κλείσε τα μάτια σου",
+    "translit": "كليسي تا ماتيا سو",
+    "arabic": "أغمض عينيك"
+  },
+  {
+    "id": "r134",
+    "category": "intimacy",
+    "greek": "Ανάπνευσε βαθιά",
+    "translit": "أنابنيفسي فاثيا",
+    "arabic": "تنفّس بعمق"
+  },
+  {
+    "id": "r135",
+    "category": "intimacy",
+    "greek": "Θέλω να νιώσω την ανάσα σου",
+    "translit": "ثيلو نا نيوسو تين أناسا سو",
+    "arabic": "أريد أن أشعر بأنفاسك"
+  },
+  {
+    "id": "r136",
+    "category": "intimacy",
+    "greek": "Πόσο σε θέλω απόψε",
+    "translit": "بوسو سي ثيلو أبوبسي",
+    "arabic": "كم أريدك الليلة"
+  },
+  {
+    "id": "r137",
+    "category": "intimacy",
+    "greek": "Δεν μπορώ να περιμένω άλλο",
+    "translit": "ذين بورو نا بيريمينو ألو",
+    "arabic": "لا أستطيع الانتظار أكثر"
+  },
+  {
+    "id": "r138",
+    "category": "intimacy",
+    "greek": "Κάνε με να νιώσω μοναδική",
+    "translit": "كاني مي نا نيوسو موناذيكي",
+    "arabic": "اجعلني أشعر أنني مميزة"
+  },
+  {
+    "id": "r139",
+    "category": "intimacy",
+    "greek": "Κάνε με να νιώσω μοναδικός",
+    "translit": "كاني مي نا نيوسو موناذيكوس",
+    "arabic": "اجعلني أشعر أنني مميز"
+  },
+  {
+    "id": "r140",
+    "category": "intimacy",
+    "greek": "Σήμερα είναι η νύχτα μας",
+    "translit": "سيميرا إيني إي نيختا ماس",
+    "arabic": "اليوم ليلتنا"
+  },
+  {
+    "id": "r141",
+    "category": "intimacy",
+    "greek": "Ας κάνουμε ένα ντους μαζί",
+    "translit": "أس كانومي إينا ندوس مازي",
+    "arabic": "لنأخذ دشاً معاً"
+  },
+  {
+    "id": "r142",
+    "category": "intimacy",
+    "greek": "Σκούπισέ με με την πετσέτα",
+    "translit": "سكوبيسي مي مي تين بيتسيتا",
+    "arabic": "جفّفني بالمنشفة"
+  },
+  {
+    "id": "r143",
+    "category": "intimacy",
+    "greek": "Έλα να ξανακοιμηθούμε",
+    "translit": "إيلا نا كساناكيميثومي",
+    "arabic": "تعال لنعود للنوم"
+  },
+  {
+    "id": "r144",
+    "category": "intimacy",
+    "greek": "Θέλω να σε νιώσω μέσα μου",
+    "translit": "ثيلو نا سي نيوسو ميسا مو",
+    "arabic": "أريد أن أشعر بكِ داخلي"
+  },
+  {
+    "id": "r145",
+    "category": "intimacy",
+    "greek": "Μπες μέσα μου",
+    "translit": "بيس ميسا مو",
+    "arabic": "ادخل فيّ"
+  },
+  {
+    "id": "r146",
+    "category": "intimacy",
+    "greek": "Θέλω να διεισδύσω μέσα σου",
+    "translit": "ثيلو نا ذييسذيسو ميسا سو",
+    "arabic": "أريد أن أولج فيكِ"
+  },
+  {
+    "id": "r147",
+    "category": "intimacy",
+    "greek": "Αργά στην αρχή",
+    "translit": "أرغا ستين أرخي",
+    "arabic": "ببطء في البداية"
+  },
+  {
+    "id": "r148",
+    "category": "intimacy",
+    "greek": "Βάλε λιπαντικό",
+    "translit": "فالي ليبانديكو",
+    "arabic": "ضع مزلّقاً"
+  },
+  {
+    "id": "r149",
+    "category": "intimacy",
+    "greek": "Χρειάζομαι λιπαντικό",
+    "translit": "خريازومي ليبانديكو",
+    "arabic": "أحتاج إلى مزلّق"
+  },
+  {
+    "id": "r150",
+    "category": "intimacy",
+    "greek": "Βάλε προφυλακτικό",
+    "translit": "فالي بروفولاكتيكو",
+    "arabic": "ارتدِ واقياً ذكرياً"
+  },
+  {
+    "id": "r151",
+    "category": "intimacy",
+    "greek": "Είσαι ασφαλής;",
+    "translit": "إيسي أسفاليس؛",
+    "arabic": "هل أنتِ في أمان / مطمئنة؟"
+  },
+  {
+    "id": "r152",
+    "category": "intimacy",
+    "greek": "Αυτό είναι καταπληκτικό",
+    "translit": "أفتو إيني كاتابليكتيكو",
+    "arabic": "هذا مذهل"
+  },
+  {
+    "id": "r153",
+    "category": "intimacy",
+    "greek": "Με κάνεις να λιώνω",
+    "translit": "مي كانيس نا ليونو",
+    "arabic": "تجعلينني أذوب"
+  },
+  {
+    "id": "r154",
+    "category": "intimacy",
+    "greek": "Μη σταματήσεις τώρα",
+    "translit": "مي ستاماتيس تورا",
+    "arabic": "لا تتوقف الآن"
+  },
+  {
+    "id": "r155",
+    "category": "intimacy",
+    "greek": "Πλησιάζω",
+    "translit": "بليسيازو",
+    "arabic": "أقترب من النهاية"
+  },
+  {
+    "id": "r156",
+    "category": "intimacy",
+    "greek": "Θα τελειώσω",
+    "translit": "ثا تيليوسو",
+    "arabic": "سأصل إلى الذروة"
+  },
+  {
+    "id": "r157",
+    "category": "intimacy",
+    "greek": "Τελείωσες;",
+    "translit": "تيليوسيس؛",
+    "arabic": "هل وصلتِ / انتهيتِ؟"
+  },
+  {
+    "id": "r158",
+    "category": "intimacy",
+    "greek": "Είχα οργασμό",
+    "translit": "إيخا أورغازمو",
+    "arabic": "وصلتُ إلى النشوة"
+  },
+  {
+    "id": "r159",
+    "category": "intimacy",
+    "greek": "Μαζί",
+    "translit": "مازي",
+    "arabic": "معاً"
+  },
+  {
+    "id": "r160",
+    "category": "intimacy",
+    "greek": "Πάρε μια ανάσα",
+    "translit": "باري ميا أناسا",
+    "arabic": "خذ نفساً"
+  },
+  {
+    "id": "r161",
+    "category": "intimacy",
+    "greek": "Ηρέμησε",
+    "translit": "إيريميسي",
+    "arabic": "اهدأ / اهدئي"
+  },
+  {
+    "id": "r162",
+    "category": "intimacy",
+    "greek": "Αφέσου",
+    "translit": "أفيسو",
+    "arabic": "استسلم / استسلمي"
+  },
+  {
+    "id": "r163",
+    "category": "intimacy",
+    "greek": "Χαλάρωσε",
+    "translit": "خالاروسي",
+    "arabic": "استرخِ"
+  },
+  {
+    "id": "r164",
+    "category": "intimacy",
+    "greek": "Πού σου αρέσει να σε αγγίζω;",
+    "translit": "بو سو أريسي نا سي أنغيزو؛",
+    "arabic": "أين تحبين أن ألمسكِ؟"
+  },
+  {
+    "id": "r165",
+    "category": "intimacy",
+    "greek": "Εδώ ακριβώς",
+    "translit": "إذو أكريفوس",
+    "arabic": "هنا بالضبط"
+  },
+  {
+    "id": "r166",
+    "category": "intimacy",
+    "greek": "Πιο ψηλά",
+    "translit": "بيو بسلا",
+    "arabic": "أعلى قليلاً"
+  },
+  {
+    "id": "r167",
+    "category": "intimacy",
+    "greek": "Πιο χαμηλά",
+    "translit": "بيو خاملا",
+    "arabic": "أسفل قليلاً"
+  },
+  {
+    "id": "r168",
+    "category": "intimacy",
+    "greek": "Πιο απαλά",
+    "translit": "بيو أبالا",
+    "arabic": "أرقّ / أخفّ"
+  },
+  {
+    "id": "r169",
+    "category": "intimacy",
+    "greek": "Πιο σταθερά",
+    "translit": "بيو ستاثيرا",
+    "arabic": "بثبات أكبر"
+  },
+  {
+    "id": "r170",
+    "category": "intimacy",
+    "greek": "Κράτα τον ρυθμό",
+    "translit": "كراتا تون ريثمو",
+    "arabic": "حافظ على الإيقاع"
+  },
+  {
+    "id": "r171",
+    "category": "intimacy",
+    "greek": "Άλλαξε ρυθμό",
+    "translit": "ألاكسي ريثمو",
+    "arabic": "غيّر الإيقاع"
+  },
+  {
+    "id": "r172",
+    "category": "intimacy",
+    "greek": "Μείνε ακίνητος",
+    "translit": "ميني أكينيتوس",
+    "arabic": "ابقَ ثابتاً"
+  },
+  {
+    "id": "r173",
+    "category": "intimacy",
+    "greek": "Κουνήσου λίγο",
+    "translit": "كونيسو ليغو",
+    "arabic": "تحرّك قليلاً"
+  },
+  {
+    "id": "r174",
+    "category": "intimacy",
+    "greek": "Γύρνα προς τα μένα",
+    "translit": "غيرنا بروس تا مينا",
+    "arabic": "استدر نحوي"
+  },
+  {
+    "id": "r175",
+    "category": "intimacy",
+    "greek": "Στάση του ιεραπόστολου",
+    "translit": "ستاسي تو إيرابوستولو",
+    "arabic": "الوضعية التبشيرية"
+  },
+  {
+    "id": "r176",
+    "category": "intimacy",
+    "greek": "Κουτάλι",
+    "translit": "كوتالي",
+    "arabic": "وضعية الملعقة"
+  },
+  {
+    "id": "r177",
+    "category": "intimacy",
+    "greek": "Καβαλάρης",
+    "translit": "كافالاريس",
+    "arabic": "الوضعية العلوية"
+  },
+  {
+    "id": "r178",
+    "category": "intimacy",
+    "greek": "Στοματικό σεξ",
+    "translit": "ستوماتيكو سيكس",
+    "arabic": "جنس فموي"
+  },
+  {
+    "id": "r179",
+    "category": "intimacy",
+    "greek": "Θέλεις στοματικό;",
+    "translit": "ثيليس ستوماتيكو؛",
+    "arabic": "هل تريدين مداعبة فموية؟"
+  },
+  {
+    "id": "r180",
+    "category": "intimacy",
+    "greek": "Μου αρέσει όταν το κάνεις",
+    "translit": "مو أريسي أوتان تو كانيس",
+    "arabic": "يعجبني عندما تفعلين ذلك"
+  },
+  {
+    "id": "r181",
+    "category": "intimacy",
+    "greek": "Κατάπιε ή φτύσε;",
+    "translit": "كاتابي إيه فتيسي؛",
+    "arabic": "أأبلع أم أخرج؟"
+  },
+  {
+    "id": "r182",
+    "category": "intimacy",
+    "greek": "Σκούπισε το πρόσωπό σου",
+    "translit": "سكوبيسي تو بروسوبو سو",
+    "arabic": "امسح وجهك"
+  },
+  {
+    "id": "r183",
+    "category": "intimacy",
+    "greek": "Αμοιβαία ευχαρίστηση",
+    "translit": "أميفييا إفخاريستيسي",
+    "arabic": "متعة متبادلة"
+  },
+  {
+    "id": "r184",
+    "category": "intimacy",
+    "greek": "Σε θέλω ξανά",
+    "translit": "سي ثيلو كسانا",
+    "arabic": "أريدك مرة أخرى"
+  },
+  {
+    "id": "r185",
+    "category": "intimacy",
+    "greek": "Όχι σήμερα, είμαι κουρασμένη",
+    "translit": "أوخي سيميرا، إيمي كوراسميني",
+    "arabic": "ليس اليوم، أنا متعبة"
+  },
+  {
+    "id": "r186",
+    "category": "intimacy",
+    "greek": "Έχω περίοδο",
+    "translit": "إيخو بيريوذو",
+    "arabic": "لديّ الدورة الشهرية"
+  },
+  {
+    "id": "r187",
+    "category": "intimacy",
+    "greek": "Είμαστε μόνοι στο σπίτι",
+    "translit": "إيماستي موني ستو سبيتي",
+    "arabic": "نحن وحدنا في المنزل"
+  },
+  {
+    "id": "r188",
+    "category": "intimacy",
+    "greek": "Κλείδωσε την πόρτα",
+    "translit": "كليذوسي تين بورتا",
+    "arabic": "أقفل الباب بالمفتاح"
+  },
+  {
+    "id": "r189",
+    "category": "intimacy",
+    "greek": "Φόρεσε κάτι σέξι",
+    "translit": "فوريسي كاتي سيكسي",
+    "arabic": "ارتدِ شيئاً مثيراً"
+  },
+  {
+    "id": "r190",
+    "category": "intimacy",
+    "greek": "Μου αρέσουν τα εσώρουχά σου",
+    "translit": "مو أريسون تا إسوروخا سو",
+    "arabic": "تعجبني ملابسك الداخلية"
+  },
+  {
+    "id": "r191",
+    "category": "intimacy",
+    "greek": "Βγάλ' τα",
+    "translit": "فغال تا",
+    "arabic": "اخلعها"
+  },
+  {
+    "id": "r192",
+    "category": "intimacy",
+    "greek": "Έλα κάτω από τα σκεπάσματα",
+    "translit": "إيلا كاتو أبو تا سكيباسماتا",
+    "arabic": "تعال تحت الأغطية"
+  },
+  {
+    "id": "r193",
+    "category": "intimacy",
+    "greek": "Μην κρυώνεις",
+    "translit": "مين كريونيس",
+    "arabic": "لا تشعر بالبرد"
+  },
+  {
+    "id": "r194",
+    "category": "intimacy",
+    "greek": "Θέλω να σε φιλήσω παντού",
+    "translit": "ثيلو نا سي فيليسو باندو",
+    "arabic": "أريد أن أقبّلكِ في كل مكان"
+  },
+  {
+    "id": "r195",
+    "category": "intimacy",
+    "greek": "Φίλησε τον λαιμό μου",
+    "translit": "فيليسي تون ليمو مو",
+    "arabic": "قبّل رقبتي"
+  },
+  {
+    "id": "r196",
+    "category": "intimacy",
+    "greek": "Φίλησε το στέρνο μου",
+    "translit": "فيليسي تو ستيرنو مو",
+    "arabic": "قبّل صدري"
+  },
+  {
+    "id": "r197",
+    "category": "intimacy",
+    "greek": "Φίλησε την κοιλιά μου",
+    "translit": "فيليسي تين كيليا مو",
+    "arabic": "قبّل بطني"
+  },
+  {
+    "id": "r198",
+    "category": "intimacy",
+    "greek": "Φίλησε τους μηρούς μου",
+    "translit": "فيليسي توس ميروس مو",
+    "arabic": "قبّل فخذيّ"
+  },
+  {
+    "id": "r199",
+    "category": "intimacy",
+    "greek": "Χάιδεψε τα μαλλιά μου",
+    "translit": "خاذيبيسي تا ماليا مو",
+    "arabic": "داعب شعري"
+  },
+  {
+    "id": "r200",
+    "category": "intimacy",
+    "greek": "Τράβα ελαφρά τα μαλλιά μου",
+    "translit": "ترافا إلافرا تا ماليا مو",
+    "arabic": "شدّ شعري برفق"
+  },
+  {
+    "id": "r201",
+    "category": "intimacy",
+    "greek": "Πίεσε με πάνω σου",
+    "translit": "بيسي مي بانو سو",
+    "arabic": "اضغطني عليك"
+  },
+  {
+    "id": "r202",
+    "category": "intimacy",
+    "greek": "Μη με αφήνεις να φύγω",
+    "translit": "مي مي أفينيس نا فيغو",
+    "arabic": "لا تدعني أبتعد"
+  },
+  {
+    "id": "r203",
+    "category": "intimacy",
+    "greek": "Σφίξε την αγκαλιά σου",
+    "translit": "سفيكسي تين أنكاليا سو",
+    "arabic": "شدّ عناقك"
+  },
+  {
+    "id": "r204",
+    "category": "intimacy",
+    "greek": "Θέλω να σε αισθανθώ",
+    "translit": "ثيلو نا سي إسثانثو",
+    "arabic": "أريد أن أشعر بكِ"
+  },
+  {
+    "id": "r205",
+    "category": "intimacy",
+    "greek": "Μυρίζεις υπέροχα",
+    "translit": "ميريزيس إيبيروخا",
+    "arabic": "رائحتكِ رائعة"
+  },
+  {
+    "id": "r206",
+    "category": "intimacy",
+    "greek": "Η γεύση σου είναι γλυκιά",
+    "translit": "إي غيفسي سو إيني غليكيا",
+    "arabic": "مذاقكِ حلو"
+  },
+  {
+    "id": "r207",
+    "category": "intimacy",
+    "greek": "Είμαι βρεγμένη",
+    "translit": "إيمي فريغميني",
+    "arabic": "أنا مبلّلة / مستثارة جداً"
+  },
+  {
+    "id": "r208",
+    "category": "intimacy",
+    "greek": "Είσαι πολύ υγρή",
+    "translit": "إيسي بولي إيغري",
+    "arabic": "أنتِ رطبة جداً"
+  },
+  {
+    "id": "r209",
+    "category": "intimacy",
+    "greek": "Έχω στύση",
+    "translit": "إيخو ستيسي",
+    "arabic": "لديّ انتصاب"
+  },
+  {
+    "id": "r210",
+    "category": "intimacy",
+    "greek": "Αγνόησε την ντροπή",
+    "translit": "أنغنيسي تين ندروبي",
+    "arabic": "تجاهل الخجل"
+  },
+  {
+    "id": "r211",
+    "category": "intimacy",
+    "greek": "Μην ντρέπεσαι μαζί μου",
+    "translit": "مين ندريبيسي مازي مو",
+    "arabic": "لا تخجلي معي"
+  },
+  {
+    "id": "r212",
+    "category": "intimacy",
+    "greek": "Πες μου τι φαντάζεσαι",
+    "translit": "بيس مو تي فاندازيسي",
+    "arabic": "أخبريني بما تتخيلين"
+  },
+  {
+    "id": "r213",
+    "category": "intimacy",
+    "greek": "Έχεις κρυφές επιθυμίες;",
+    "translit": "إيخيس كريفيس إبيثيمييس؛",
+    "arabic": "هل لديكِ رغبات خفية؟"
+  },
+  {
+    "id": "r214",
+    "category": "intimacy",
+    "greek": "Θέλω να ικανοποιήσω κάθε επιθυμία σου",
+    "translit": "ثيلو نا إيكانوبييسو كاثي إبيثيميا سو",
+    "arabic": "أريد أن أرضي كل رغباتكِ"
+  },
+  {
+    "id": "r215",
+    "category": "intimacy",
+    "greek": "Είσαι πολύ ευαίσθητη",
+    "translit": "إيسي بولي إفيسثيتي",
+    "arabic": "أنتِ حساسة جداً"
+  },
+  {
+    "id": "r216",
+    "category": "intimacy",
+    "greek": "Αυτό το σημείο με τρελαίνει",
+    "translit": "أفتو تو سيميو مي تريلني",
+    "arabic": "هذه النقطة تجننني"
+  },
+  {
+    "id": "r217",
+    "category": "intimacy",
+    "greek": "Μη σταματήσεις εκεί",
+    "translit": "مي ستاماتيس إكي",
+    "arabic": "لا تتوقف هناك"
+  },
+  {
+    "id": "r218",
+    "category": "intimacy",
+    "greek": "Κάνε κύκλους με τα δάχτυλά σου",
+    "translit": "كاني كيكلوس مي تا ذاختيلا سو",
+    "arabic": "اصنع دوائر بأصابعك"
+  },
+  {
+    "id": "r219",
+    "category": "intimacy",
+    "greek": "Πίεσε λίγο πιο δυνατά",
+    "translit": "بيسي ليغو بيو ذيناتا",
+    "arabic": "اضغط أقوى قليلاً"
+  },
+  {
+    "id": "r220",
+    "category": "intimacy",
+    "greek": "Τώρα πιο σιγά",
+    "translit": "تورا بيو سيغا",
+    "arabic": "الآن أهدأ / أبطأ"
+  },
+  {
+    "id": "r221",
+    "category": "intimacy",
+    "greek": "Μη βιάζεσαι να τελειώσεις",
+    "translit": "مي فيازيسي نا تيليوسيس",
+    "arabic": "لا تستعجل في الانتهاء"
+  },
+  {
+    "id": "r222",
+    "category": "intimacy",
+    "greek": "Κράτα το μέσα σου",
+    "translit": "كراتا تو ميسا سو",
+    "arabic": "أبقِهِ في داخلك"
+  },
+  {
+    "id": "r223",
+    "category": "intimacy",
+    "greek": "Μου αρέσει ο ήχος σου",
+    "translit": "مو أريسي أو إيخوس سو",
+    "arabic": "يعجبني صوتك"
+  },
+  {
+    "id": "r224",
+    "category": "intimacy",
+    "greek": "Μη φοβάσαι να ακουστείς",
+    "translit": "مين فوفاسي نا أكوستيس",
+    "arabic": "لا تخشي أن يُسمع صوتك"
+  },
+  {
+    "id": "r225",
+    "category": "intimacy",
+    "greek": "Είσαι απίστευτη στο κρεβάτι",
+    "translit": "إيسي أبيستيفتي ستو كريفاتي",
+    "arabic": "أنتِ مذهلة في السرير"
+  },
+  {
+    "id": "r226",
+    "category": "intimacy",
+    "greek": "Είσαι απίστευτος στο κρεβάτι",
+    "translit": "إيسي أبيستيفتوس ستو كريفاتي",
+    "arabic": "أنت مذهل في السرير"
+  },
+  {
+    "id": "r227",
+    "category": "intimacy",
+    "greek": "Δεν έχω ξανανιώσει έτσι",
+    "translit": "ذين إيخو كسانانيوسي إتسي",
+    "arabic": "لم أشعر هكذا من قبل"
+  },
+  {
+    "id": "r228",
+    "category": "intimacy",
+    "greek": "Μου λείπει η επαφή μας",
+    "translit": "مو ليبي إي إيبافي ماس",
+    "arabic": "ينقصني تلامسنا"
+  },
+  {
+    "id": "r229",
+    "category": "intimacy",
+    "greek": "Πάμε να ξαπλώσουμε νωρίς",
+    "translit": "بامي نا كسابلسومي نوريس",
+    "arabic": "لنستلقِ مبكراً"
+  },
+  {
+    "id": "r230",
+    "category": "intimacy",
+    "greek": "Σήμερα θα μείνουμε όλη μέρα στο κρεβάτι",
+    "translit": "سيميرا ثا مينومي أولي ميرا ستو كريفاتي",
+    "arabic": "اليوم سنبقى طوال اليوم في السرير"
+  },
+  {
+    "id": "r231",
+    "category": "intimacy",
+    "greek": "Ας κάνουμε ένα διάλειμμα",
+    "translit": "أس كانومي إينا ذياليمّا",
+    "arabic": "لنأخذ استراحة"
+  },
+  {
+    "id": "r232",
+    "category": "intimacy",
+    "greek": "Φέρε ένα ποτήρι νερό",
+    "translit": "فيري إينا بوتيري نيرو",
+    "arabic": "أحضر كوب ماء"
+  },
+  {
+    "id": "r233",
+    "category": "intimacy",
+    "greek": "Μήπως διψάς;",
+    "translit": "ميبوس ذيبساس؛",
+    "arabic": "هل تعطشين؟"
+  },
+  {
+    "id": "r234",
+    "category": "intimacy",
+    "greek": "Πώς νιώθεις τώρα;",
+    "translit": "بوس نيothيس تورا؛",
+    "arabic": "كيف تشعرين الآن؟"
+  },
+  {
+    "id": "r235",
+    "category": "intimacy",
+    "greek": "Είμαι πολύ χαρούμενος μαζί σου",
+    "translit": "إيمي بولي خارومينوس مازي سو",
+    "arabic": "أنا سعيد جداً معكِ"
+  },
+  {
+    "id": "r236",
+    "category": "intimacy",
+    "greek": "Είμαι πολύ χαρούμενη μαζί σου",
+    "translit": "إيمي بولي خاروميني مازي سو",
+    "arabic": "أنا سعيدة جداً معك"
+  },
+  {
+    "id": "r237",
+    "category": "intimacy",
+    "greek": "Σ' ευχαριστώ για όλα",
+    "translit": "سيفخاريستو يا أولا",
+    "arabic": "شكراً لك على كل شيء"
+  },
+  {
+    "id": "r238",
+    "category": "intimacy",
+    "greek": "Δεν μετανιώνω για τίποτα",
+    "translit": "ذين ميتانيونو يا تيبوتا",
+    "arabic": "لا أندم على أي شيء"
+  },
+  {
+    "id": "r239",
+    "category": "intimacy",
+    "greek": "Θέλεις να κοιμηθούμε αγκαλιά;",
+    "translit": "ثيليس نا كيميثومي أنكاليا؛",
+    "arabic": "هل تريدين أن ننام متعانقين؟"
+  },
+  {
+    "id": "r240",
+    "category": "intimacy",
+    "greek": "Μην απομακρυνθείς στον ύπνο",
+    "translit": "مين أبومكرينثيس ستون إيبنو",
+    "arabic": "لا تبتعد أثناء النوم"
+  },
+  {
+    "id": "r241",
+    "category": "intimacy",
+    "greek": "Καλημέρα αγάπη μου",
+    "translit": "كاليميرا أغابي مو",
+    "arabic": "صباح الخير يا حبيبتي"
+  },
+  {
+    "id": "r242",
+    "category": "intimacy",
+    "greek": "Ένα φιλί για καλημέρα",
+    "translit": "إينا فيلي يا كاليميرا",
+    "arabic": "قبلة لصباح الخير"
+  },
+  {
+    "id": "r243",
+    "category": "intimacy",
+    "greek": "Ας ξεκινήσουμε ξανά",
+    "translit": "أس كسيكينيسومي كسانا",
+    "arabic": "لنبدأ من جديد"
+  },
+  {
+    "id": "r244",
+    "category": "intimacy",
+    "greek": "Θέλω να σε νιώθω δίπλα μου",
+    "translit": "ثيلو نا سي نيوتو ذيبلا مو",
+    "arabic": "أريد أن أشعر بوجودك بجانبي"
+  },
+  {
+    "id": "r245",
+    "category": "intimacy",
+    "greek": "Μην απομακρύνεσαι απόψε",
+    "translit": "مين أبومكرينيسي أبوبسي",
+    "arabic": "لا تبتعد الليلة"
+  },
+  {
+    "id": "r246",
+    "category": "intimacy",
+    "greek": "Φέρε το πρόσωπό σου εδώ",
+    "translit": "فيري تو بروسوبو سو إذو",
+    "arabic": "قرّب وجهك إلى هنا"
+  },
+  {
+    "id": "r247",
+    "category": "intimacy",
+    "greek": "Φίλησε το μέτωπό μου",
+    "translit": "فيليسي تو ميتوبو مو",
+    "arabic": "قبّل جبهتي"
+  },
+  {
+    "id": "r248",
+    "category": "intimacy",
+    "greek": "Φίλησε τα μάγουλά μου",
+    "translit": "فيليسي تا ماغولا مو",
+    "arabic": "قبّل خديّ"
+  },
+  {
+    "id": "r249",
+    "category": "intimacy",
+    "greek": "Φίλησε το πιγούνι μου",
+    "translit": "فيليسي تو بيغوني مو",
+    "arabic": "قبّل ذقني"
+  },
+  {
+    "id": "r250",
+    "category": "intimacy",
+    "greek": "Φίλησε τον αυχένα μου",
+    "translit": "فيليسي تون أفيخينا مو",
+    "arabic": "قبّل قفاي"
+  },
+  {
+    "id": "r251",
+    "category": "intimacy",
+    "greek": "Φίλησε τα δάχτυλά μου",
+    "translit": "فيليسي تا ذاختيلا مو",
+    "arabic": "قبّل أصابعي"
+  },
+  {
+    "id": "r252",
+    "category": "intimacy",
+    "greek": "Φίλησε τις παλάμες μου",
+    "translit": "فيليسي تيس بالاميس مو",
+    "arabic": "قبّل راحتي يديّ"
+  },
+  {
+    "id": "r253",
+    "category": "intimacy",
+    "greek": "Φίλησε το στήθος μου",
+    "translit": "فيليسي تو ستيثوس مو",
+    "arabic": "قبّل صدري"
+  },
+  {
+    "id": "r254",
+    "category": "intimacy",
+    "greek": "Φίλησε τις θηλές μου",
+    "translit": "فيليسي تيس ثيليس مو",
+    "arabic": "قبّل حلمتيّ"
+  },
+  {
+    "id": "r255",
+    "category": "intimacy",
+    "greek": "Φίλησε τον αφαλό μου",
+    "translit": "فيليسي تون أفالو مو",
+    "arabic": "قبّل سرتي"
+  },
+  {
+    "id": "r256",
+    "category": "intimacy",
+    "greek": "Φίλησε την εσωτερική πλευρά των μηρών μου",
+    "translit": "فيليسي تين إسوتيريكي بليفرا تون ميرون مو",
+    "arabic": "قبّل باطن فخذيّ"
+  },
+  {
+    "id": "r257",
+    "category": "intimacy",
+    "greek": "Φίλησε τα γόνατά μου",
+    "translit": "فيليسي تا غوناتا مو",
+    "arabic": "قبّل ركبتيّ"
+  },
+  {
+    "id": "r258",
+    "category": "intimacy",
+    "greek": "Φίλησε τα πέλματά μου",
+    "translit": "فيليسي تا بيلماتا مو",
+    "arabic": "قبّل باطن قدميّ"
+  },
+  {
+    "id": "r259",
+    "category": "intimacy",
+    "greek": "Χάιδεψε τη μέση μου",
+    "translit": "خاذيبيسي تي ميسي مو",
+    "arabic": "داعب خصري"
+  },
+  {
+    "id": "r260",
+    "category": "intimacy",
+    "greek": "Χάιδεψε τους γοφούς μου",
+    "translit": "خاذيبيسي توس غوفوس مو",
+    "arabic": "داعب وركيّ"
+  },
+  {
+    "id": "r261",
+    "category": "intimacy",
+    "greek": "Χάιδεψε τους μηρούς μου",
+    "translit": "خاذيبيسي توس ميروس مو",
+    "arabic": "داعب فخذيّ"
+  },
+  {
+    "id": "r262",
+    "category": "intimacy",
+    "greek": "Χάιδεψε την πλάτη μου απαλά",
+    "translit": "خاذيبيسي تين بلاتي مو أبالا",
+    "arabic": "داعب ظهري برفق"
+  },
+  {
+    "id": "r263",
+    "category": "intimacy",
+    "greek": "Χάιδεψε το πρόσωπό μου",
+    "translit": "خاذيبيسي تو بروسوبو مو",
+    "arabic": "داعب وجهي"
+  },
+  {
+    "id": "r264",
+    "category": "intimacy",
+    "greek": "Κράτα με σφιχτά στην αγκαλιά σου",
+    "translit": "كراتا مي سفيختا ستين أنكاليا سو",
+    "arabic": "أبقني بقوة في حضنك"
+  },
+  {
+    "id": "r265",
+    "category": "intimacy",
+    "greek": "Μη με αφήνεις μόνο",
+    "translit": "مي مي أفينيس مونو",
+    "arabic": "لا تتركني وحيداً"
+  },
+  {
+    "id": "r266",
+    "category": "intimacy",
+    "greek": "Μη με αφήνεις μόνη",
+    "translit": "مي مي أفينيس موني",
+    "arabic": "لا تتركني وحدي"
+  },
+  {
+    "id": "r267",
+    "category": "intimacy",
+    "greek": "Θέλω να σε ξεγυμνώσω με τα μάτια",
+    "translit": "ثيلو نا سي كسيغيموسو مي تا ماتيا",
+    "arabic": "أريد أن أعرّيكِ بنظراتي"
+  },
+  {
+    "id": "r268",
+    "category": "intimacy",
+    "greek": "Μου αρέσει όταν με κοιτάς έτσι απόψε",
+    "translit": "مو أريسي أوتان مي كيتاس إتسي أبوبسي",
+    "arabic": "يعجبني عندما تنظرين إليّ هكذا الليلة"
+  },
+  {
+    "id": "r269",
+    "category": "intimacy",
+    "greek": "Σήμερα έχεις άλλη ενέργεια",
+    "translit": "سيميرا إيخيس ألي إنيرغيا",
+    "arabic": "اليوم لديكِ طاقة مختلفة"
+  },
+  {
+    "id": "r270",
+    "category": "intimacy",
+    "greek": "Με κάνεις να θέλω περισσότερο",
+    "translit": "مي كانيس نا ثيلو بيريسوتيرو",
+    "arabic": "تجعلينني أريد المزيد"
+  },
+  {
+    "id": "r271",
+    "category": "intimacy",
+    "greek": "Δεν χορταίνω να σε αγγίζω",
+    "translit": "ذين خورينو نا سي أنغيزو",
+    "arabic": "لا أشبع من لمسكِ"
+  },
+  {
+    "id": "r272",
+    "category": "intimacy",
+    "greek": "Δεν χορταίνω να σε φιλάω",
+    "translit": "ذين خورينو نا سي فيلاو",
+    "arabic": "لا أشبع من تقبيلكِ"
+  },
+  {
+    "id": "r273",
+    "category": "intimacy",
+    "greek": "Είσαι όλο το μυαλό μου",
+    "translit": "إيسي أولو تو ميالو مو",
+    "arabic": "أنتِ تشغلين كل تفكيري"
+  },
+  {
+    "id": "r274",
+    "category": "intimacy",
+    "greek": "Σε σκέφτομαι όλη μέρα",
+    "translit": "سي سكيفتومي أولي ميرا",
+    "arabic": "أفكر فيكِ طوال اليوم"
+  },
+  {
+    "id": "r275",
+    "category": "intimacy",
+    "greek": "Ανυπομονώ να γυρίσω σπίτι",
+    "translit": "أنيبومونو نا غيريسو سبيتي",
+    "arabic": "أتوق للعودة إلى المنزل"
+  },
+  {
+    "id": "r276",
+    "category": "intimacy",
+    "greek": "Κλείσε τα παντζούρια",
+    "translit": "كليسي تا باندزوريا",
+    "arabic": "أغلق الستائر الخارجية"
+  },
+  {
+    "id": "r277",
+    "category": "intimacy",
+    "greek": "Τράβα τις κουρτίνες",
+    "translit": "ترافا تيس كورتينيس",
+    "arabic": "اسدل الستائر"
+  },
+  {
+    "id": "r278",
+    "category": "intimacy",
+    "greek": "Άναψε κεριά",
+    "translit": "أناψي كيريا",
+    "arabic": "أشعل الشموع"
+  },
+  {
+    "id": "r279",
+    "category": "intimacy",
+    "greek": "Βάλε χαλαρωτική μουσική",
+    "translit": "فالي خالاروتيكي موسيكي",
+    "arabic": "شغّل موسيقى هادئة"
+  },
+  {
+    "id": "r280",
+    "category": "intimacy",
+    "greek": "Φέρε το λάδι για μασάζ",
+    "translit": "فيري تو لاذي يا مازاز",
+    "arabic": "أحضر زيت التدليك"
+  },
+  {
+    "id": "r281",
+    "category": "intimacy",
+    "greek": "Το λάδι είναι ζεστό",
+    "translit": "تو لاذي إيني زيستو",
+    "arabic": "الزيت دافئ"
+  },
+  {
+    "id": "r282",
+    "category": "intimacy",
+    "greek": "Ξεκούμπωσε το πουκάμισό μου",
+    "translit": "كسيكومبوسي تو بوكاميسو مو",
+    "arabic": "فكّ أزرار قميصي"
+  },
+  {
+    "id": "r283",
+    "category": "intimacy",
+    "greek": "Κατέβασε το φερμουάρ",
+    "translit": "كاتيفاسي تو فيرموار",
+    "arabic": "أنزل السحّاب"
+  },
+  {
+    "id": "r284",
+    "category": "intimacy",
+    "greek": "Βγάλε τις κάλτσες σου",
+    "translit": "فغالي تيس كالتسيس سو",
+    "arabic": "اخلع جواربك"
+  },
+  {
+    "id": "r285",
+    "category": "intimacy",
+    "greek": "Κράτα το κουβερλί πάνω μας",
+    "translit": "كراتا تو كوفيرلي بانو ماس",
+    "arabic": "أبقِ الغطاء فوقنا"
+  },
+  {
+    "id": "r286",
+    "category": "intimacy",
+    "greek": "Ας ξαπλώσουμε άνετα",
+    "translit": "أس كسابلسومي أنيتا",
+    "arabic": "لنستلقِ براحة"
+  },
+  {
+    "id": "r287",
+    "category": "intimacy",
+    "greek": "Βάλε ένα μαξιλάρι κάτω από τη μέση",
+    "translit": "فالي إينا ماكسيلاري كاتو أبو تي ميسي",
+    "arabic": "ضع وسادة تحت الخصر"
+  },
+  {
+    "id": "r288",
+    "category": "intimacy",
+    "greek": "Πώς σου φαίνεται αυτή η γωνία;",
+    "translit": "بوس سو فينيتي أفتي إي غونيا؛",
+    "arabic": "كيف تبدو لكِ هذه الزاوية؟"
+  },
+  {
+    "id": "r289",
+    "category": "intimacy",
+    "greek": "Δοκίμασε να γυρίσεις λίγο",
+    "translit": "ذوكيماسي نا غيريسيس ليغو",
+    "arabic": "جرّب أن تستدير قليلاً"
+  },
+  {
+    "id": "r290",
+    "category": "intimacy",
+    "greek": "Κράτα την ισορροπία σου",
+    "translit": "كراتا تين إيسوروبية سو",
+    "arabic": "حافظ على توازنك"
+  },
+  {
+    "id": "r291",
+    "category": "intimacy",
+    "greek": "Μη φοβάσαι να στηριχτείς πάνω μου",
+    "translit": "مين فوفاسي نا ستيريختيس بانو مو",
+    "arabic": "لا تخشي أن تستندي عليّ"
+  },
+  {
+    "id": "r292",
+    "category": "intimacy",
+    "greek": "Είμαι εδώ για σένα",
+    "translit": "إيمي إذو يا سينا",
+    "arabic": "أنا هنا من أجلك"
+  },
+  {
+    "id": "r293",
+    "category": "intimacy",
+    "greek": "Πάρε τον χρόνο σου",
+    "translit": "باري تون خرونو سو",
+    "arabic": "خذ وقتك"
+  },
+  {
+    "id": "r294",
+    "category": "intimacy",
+    "greek": "Θέλω να σε νιώσω σε κάθε σπιθαμή",
+    "translit": "ثيلو نا سي نيوسو سي كاثي سبيثامي",
+    "arabic": "أريد أن أشعر بكِ في كل إنش"
+  },
+  {
+    "id": "r295",
+    "category": "intimacy",
+    "greek": "Σταύρωσε τα πόδια σου γύρω μου",
+    "translit": "ستافروسي تا بوذيا سو غيرو مو",
+    "arabic": "لفّي ساقيكِ حولي"
+  },
+  {
+    "id": "r296",
+    "category": "intimacy",
+    "greek": "Πάρε με στο στόμα σου",
+    "translit": "باري مي ستو ستوما سو",
+    "arabic": "خذني في فمك"
+  },
+  {
+    "id": "r297",
+    "category": "intimacy",
+    "greek": "Γλείψε με απαλά",
+    "translit": "غليبسي مي أبالا",
+    "arabic": "العقني برفق"
+  },
+  {
+    "id": "r298",
+    "category": "intimacy",
+    "greek": "Ρούφηξέ το λίγο",
+    "translit": "روفيكسي تو ليغو",
+    "arabic": "مصّه قليلاً"
+  },
+  {
+    "id": "r299",
+    "category": "intimacy",
+    "greek": "Θέλω να σου κάνω στοματικό",
+    "translit": "ثيلو نا سو كانو ستوماتيكو",
+    "arabic": "أريد أن أمنحكِ مداعبة فموية"
+  },
+  {
+    "id": "r300",
+    "category": "intimacy",
+    "greek": "Ξάπλωσε στην άκρη του κρεβατιού",
+    "translit": "كسابلوسي ستين أكري تو كريفاتيو",
+    "arabic": "استلقِ على حافة السرير"
+  },
+  {
+    "id": "r301",
+    "category": "intimacy",
+    "greek": "Πιάσε με από τους γοφούς",
+    "translit": "بياسي مي أبو توس غوفوس",
+    "arabic": "أمسكني من الوركين"
+  },
+  {
+    "id": "r302",
+    "category": "intimacy",
+    "greek": "Κράτα με από τους ώμους",
+    "translit": "كراتا مي أبو توس أوموس",
+    "arabic": "أمسكني من الكتفين"
+  },
+  {
+    "id": "r303",
+    "category": "intimacy",
+    "greek": "Βάλε τα χέρια σου κάτω από την πλάτη μου",
+    "translit": "فالي تا خريا سو كاتو أبو تين بلاتي مو",
+    "arabic": "ضع يديك تحت ظهري"
+  },
+  {
+    "id": "r304",
+    "category": "intimacy",
+    "greek": "Μη με τραβάς τόσο δυνατά",
+    "translit": "مي مي ترافاس توسو ذيناتا",
+    "arabic": "لا تشدّني بقوة كهذه"
+  },
+  {
+    "id": "r305",
+    "category": "intimacy",
+    "greek": "Λίγο πιο βαθιά αυτή τη φορά",
+    "translit": "ليغو بيو فاثيا أفتي تي فورا",
+    "arabic": "أعمق قليلاً هذه المرة"
+  },
+  {
+    "id": "r306",
+    "category": "intimacy",
+    "greek": "Όχι τόσο βαθιά",
+    "translit": "أوخي توسو فاثيا",
+    "arabic": "ليس بهذه العمق"
+  },
+  {
+    "id": "r307",
+    "category": "intimacy",
+    "greek": "Μου αρέσει η πίεση",
+    "translit": "مو أريسي إي بيسي",
+    "arabic": "يعجبني الضغط"
+  },
+  {
+    "id": "r308",
+    "category": "intimacy",
+    "greek": "Σταμάτα για ένα δευτερόλεπτο",
+    "translit": "ستاماتا يا إينا ذيفتيروليبتو",
+    "arabic": "توقف لثانية"
+  },
+  {
+    "id": "r309",
+    "category": "intimacy",
+    "greek": "Ας αλλάξουμε στάση",
+    "translit": "أس ألاكسومي ستاسي",
+    "arabic": "لنغيّر الوضعية"
+  },
+  {
+    "id": "r310",
+    "category": "intimacy",
+    "greek": "Γύρνα στα τέσσερα",
+    "translit": "غيرنا ستا تيسيرا",
+    "arabic": "قف على أربع"
+  },
+  {
+    "id": "r311",
+    "category": "intimacy",
+    "greek": "Κράτα το κεφάλι σου ψηλά",
+    "translit": "كراتا تو كيفالي سو بسلا",
+    "arabic": "أبقِ رأسك مرفوعاً"
+  },
+  {
+    "id": "r312",
+    "category": "intimacy",
+    "greek": "Ακούμπησε το μέτωπό σου στο δικό μου",
+    "translit": "أكوبيسي تو ميتوبو سو ستو ذيكو مو",
+    "arabic": "أسند جبهتك إلى جبهتي"
+  },
+  {
+    "id": "r313",
+    "category": "intimacy",
+    "greek": "Νιώσε τον παλμό μου",
+    "translit": "نيوسي تون بالمـو مو",
+    "arabic": "اشعر بنبضي"
+  },
+  {
+    "id": "r314",
+    "category": "intimacy",
+    "greek": "Ανάπνευσε μαζί μου",
+    "translit": "أنابنيفسي مازي مو",
+    "arabic": "تنفّس معي"
+  },
+  {
+    "id": "r315",
+    "category": "intimacy",
+    "greek": "Μην κρατάς την αναπνοή σου",
+    "translit": "مين كراتاس تين أنابنوئي سو",
+    "arabic": "لا تكتم أنفاسك"
+  },
+  {
+    "id": "r316",
+    "category": "intimacy",
+    "greek": "Πλησιάζω κι εγώ",
+    "translit": "بليسيازو كي إغو",
+    "arabic": "أنا أيضاً أقترب"
+  },
+  {
+    "id": "r317",
+    "category": "intimacy",
+    "greek": "Είμαι πολύ κοντά",
+    "translit": "إيمي بولي كوندا",
+    "arabic": "أنا قريب جداً"
+  },
+  {
+    "id": "r318",
+    "category": "intimacy",
+    "greek": "Μη σταματάς τώρα, το έχω",
+    "translit": "مي ستاماتاس تورا، تو إيخو",
+    "arabic": "لا تتوقف الآن، أوشكت"
+  },
+  {
+    "id": "r319",
+    "category": "intimacy",
+    "greek": "Τελειώνω μαζί σου",
+    "translit": "تيليونو مازي سو",
+    "arabic": "أصل إلى الذروة معك"
+  },
+  {
+    "id": "r320",
+    "category": "intimacy",
+    "greek": "Ναι, ακριβώς εκεί",
+    "translit": "ني، أكريفوس إكي",
+    "arabic": "نعم، هناك بالضبط"
+  },
+  {
+    "id": "r321",
+    "category": "intimacy",
+    "greek": "Μην κουνιέσαι",
+    "translit": "مين كونييسي",
+    "arabic": "لا تتحرك"
+  },
+  {
+    "id": "r322",
+    "category": "intimacy",
+    "greek": "Μείνε έτσι για λίγο",
+    "translit": "ميني إتسي يا ليغو",
+    "arabic": "ابقَ هكذا قليلاً"
+  },
+  {
+    "id": "r323",
+    "category": "intimacy",
+    "greek": "Θέλω να σε κοιτάζω καθώς το κάνουμε",
+    "translit": "ثيلو نا سي كيتازو كاثوس تو كانومي",
+    "arabic": "أريد أن أنظر إليك ونحن نفعل ذلك"
+  },
+  {
+    "id": "r324",
+    "category": "intimacy",
+    "greek": "Στον καθρέφτη",
+    "translit": "ستون كاثريفتي",
+    "arabic": "أمام المرآة"
+  },
+  {
+    "id": "r325",
+    "category": "intimacy",
+    "greek": "Φαίνεσαι απίστευτη",
+    "translit": "فينيسي أبيستيفتي",
+    "arabic": "تبدين مذهلة"
+  },
+  {
+    "id": "r326",
+    "category": "intimacy",
+    "greek": "Φαίνεσαι πανέμορφη όταν ιδρώνεις",
+    "translit": "فينيسي بانيمورفي أوتان إذرونيس",
+    "arabic": "تبدين جميلة جداً عندما تتعرقين"
+  },
+  {
+    "id": "r327",
+    "category": "intimacy",
+    "greek": "Δεν με νοιάζει η ακαταστασία",
+    "translit": "ذين مي نيازي إي أكاتاستاسيا",
+    "arabic": "لا أهتم بالفوضى"
+  },
+  {
+    "id": "r328",
+    "category": "intimacy",
+    "greek": "Ας βάλουμε μια πετσέτα από κάτω",
+    "translit": "أس فالومي ميا بيتسيتا أبو كاتو",
+    "arabic": "لنضع منشفة من الأسفل"
+  },
+  {
+    "id": "r329",
+    "category": "intimacy",
+    "greek": "Έχεις χαρτομάντιλα;",
+    "translit": "إيخيس خارتومانذيلا؛",
+    "arabic": "هل لديك مناديل ورقية؟"
+  },
+  {
+    "id": "r330",
+    "category": "intimacy",
+    "greek": "Μην σηκωθείς αμέσως",
+    "translit": "مين سيكوثيس أميسوس",
+    "arabic": "لا تقم فوراً"
+  },
+  {
+    "id": "r331",
+    "category": "intimacy",
+    "greek": "Μείνε αγκαλιά μου πέντε λεπτά",
+    "translit": "ميني أنكاليا مو بيندي ليبتا",
+    "arabic": "ابقَ في حضني خمس دقائق"
+  },
+  {
+    "id": "r332",
+    "category": "intimacy",
+    "greek": "Αισθάνομαι υπέροχα",
+    "translit": "إسثانومي إيبيروخا",
+    "arabic": "أشعر أنني رائع"
+  },
+  {
+    "id": "r333",
+    "category": "intimacy",
+    "greek": "Είσαι ζεστός",
+    "translit": "إيسي زيستوس",
+    "arabic": "أنت دافئ"
+  },
+  {
+    "id": "r334",
+    "category": "intimacy",
+    "greek": "Είσαι ζεστή",
+    "translit": "إيسي زيستي",
+    "arabic": "أنتِ دافئة"
+  },
+  {
+    "id": "r335",
+    "category": "intimacy",
+    "greek": "Μου αρέσει η ηρεμία μετά",
+    "translit": "مو أريسي إي إيريميا ميتا",
+    "arabic": "يعجبني الهدوء بعد ذلك"
+  },
+  {
+    "id": "r336",
+    "category": "intimacy",
+    "greek": "Έλα να ξαπλώσουμε στο πλάι",
+    "translit": "إيلا نا كسابلسومي ستو بلاي",
+    "arabic": "تعال لنستلقي على الجانب"
+  },
+  {
+    "id": "r337",
+    "category": "intimacy",
+    "greek": "Μπορώ να σου κάνω μια ερώτηση;",
+    "translit": "بورو نا سو كانو ميا إروتيسي؛",
+    "arabic": "هل يمكنني أن أسألك سؤالاً؟"
+  },
+  {
+    "id": "r338",
+    "category": "intimacy",
+    "greek": "Τι θα ήθελες να κάνουμε την επόμενη φορά;",
+    "translit": "تي ثا إيثيليس نا كانومي تين إيبوميني فورا؛",
+    "arabic": "ماذا تحب أن نفعل في المرة القادمة؟"
+  },
+  {
+    "id": "r339",
+    "category": "intimacy",
+    "greek": "Υπάρχει κάτι που δεν σου άρεσε;",
+    "translit": "إيبارخي كاتي بو ذين سو أريسي؛",
+    "arabic": "هل هناك شيء لم يعجبك؟"
+  },
+  {
+    "id": "r340",
+    "category": "intimacy",
+    "greek": "Όλα ήταν τέλεια",
+    "translit": "أولا إيتان تيليا",
+    "arabic": "كل شيء كان مثالياً"
+  },
+  {
+    "id": "r341",
+    "category": "intimacy",
+    "greek": "Πες μου την αλήθεια",
+    "translit": "بيس مو تين أليثيا",
+    "arabic": "قل لي الحقيقة"
+  },
+  {
+    "id": "r342",
+    "category": "intimacy",
+    "greek": "Θα σε περιμένω όσο χρειαστεί",
+    "translit": "ثا سي بيريمينو أوسو خرياستي",
+    "arabic": "سأنتظرك مهما احتجت"
+  },
+  {
+    "id": "r343",
+    "category": "intimacy",
+    "greek": "Μόνο εσύ και εγώ",
+    "translit": "مونو إسي كي إغو",
+    "arabic": "أنت وأنا فقط"
+  },
+  {
+    "id": "r344",
+    "category": "intimacy",
+    "greek": "Θέλω να σε ξυπνήσω με φιλιά",
+    "translit": "ثيلو نا سي كسيبنيسو مي فيليا",
+    "arabic": "أريد أن أوقظك بالقبل"
+  },
+  {
+    "id": "r345",
+    "category": "intimacy",
+    "greek": "Πρωινό σεξ",
+    "translit": "بروينو سيكس",
+    "arabic": "علاقة صباحية"
+  },
+  {
+    "id": "r346",
+    "category": "intimacy",
+    "greek": "Δεν έχω πλύνει τα δόντια μου",
+    "translit": "ذين إيخو بليني تا ذونديا مو",
+    "arabic": "لم أغسل أسناني بعد"
+  },
+  {
+    "id": "r347",
+    "category": "intimacy",
+    "greek": "Πάρε μια τσίχλα πρώτα",
+    "translit": "باري ميا تسيخلا بروتا",
+    "arabic": "خذ علكة أولاً"
+  },
+  {
+    "id": "r348",
+    "category": "intimacy",
+    "greek": "Κλείδωσε το μπάνιο",
+    "translit": "كليذوسي تو بانيو",
+    "arabic": "أقفل باب الحمام"
+  },
+  {
+    "id": "r349",
+    "category": "intimacy",
+    "greek": "Το νερό είναι καυτό",
+    "translit": "تو نيرو إيني كافتـو",
+    "arabic": "الماء ساخن جداً"
+  },
+  {
+    "id": "r350",
+    "category": "intimacy",
+    "greek": "Ρύθμισε το νερό πιο δροσερό",
+    "translit": "ريثميسي تو نيرو بيو ذروسيرو",
+    "arabic": "اضبط الماء ليكون ألطف برودة"
+  },
+  {
+    "id": "r351",
+    "category": "intimacy",
+    "greek": "Σάπουνισέ μου την πλάτη",
+    "translit": "سابونيسي مي تين بلاتي",
+    "arabic": "ضع الصابون على ظهري"
+  },
+  {
+    "id": "r352",
+    "category": "intimacy",
+    "greek": "Μη γλιστρήσεις",
+    "translit": "مي غليستريس",
+    "arabic": "لا تنزلق"
+  },
+  {
+    "id": "r353",
+    "category": "intimacy",
+    "greek": "Ας βγούμε πριν κρυώσουμε",
+    "translit": "أس فغومي برين كريوسومي",
+    "arabic": "لنخرج قبل أن نشعر بالبرد"
+  },
+  {
+    "id": "r354",
+    "category": "intimacy",
+    "greek": "Φόρεσε το μπουρνούζι σου",
+    "translit": "فوريسي تو بورنوزي سو",
+    "arabic": "ارتدِ رداء الاستحمام"
+  },
+  {
+    "id": "r355",
+    "category": "intimacy",
+    "greek": "Μου αρέσει ο καναπές απόψε",
+    "translit": "مو أريسي أو كانابيس أبوبسي",
+    "arabic": "يعجبني الأريكة الليلة"
+  },
+  {
+    "id": "r356",
+    "category": "intimacy",
+    "greek": "Κάτσε στα πόδια μου",
+    "translit": "كاتسي ستا بوذيا مو",
+    "arabic": "اجلس في حجري"
+  },
+  {
+    "id": "r357",
+    "category": "intimacy",
+    "greek": "Γύρνα πλάτη σε μένα",
+    "translit": "غيرنا بلاتي سي مينا",
+    "arabic": "أدر ظهرك إليّ"
+  },
+  {
+    "id": "r358",
+    "category": "intimacy",
+    "greek": "Ακούμπησε τα χέρια σου στον τοίχο",
+    "translit": "أكوبيسي تا خريا سو ستون تيخو",
+    "arabic": "ضع يديك على الجدار"
+  },
+  {
+    "id": "r359",
+    "category": "intimacy",
+    "greek": "Λύγισε λίγο τα γόνατα",
+    "translit": "ليغيسي ليغو تا غوناتا",
+    "arabic": "اثنِ ركبتيك قليلاً"
+  },
+  {
+    "id": "r360",
+    "category": "intimacy",
+    "greek": "Κράτα με σταθερά",
+    "translit": "كراتا مي ستاثيرا",
+    "arabic": "أمسكني بثبات"
+  },
+  {
+    "id": "r361",
+    "category": "intimacy",
+    "greek": "Αυτό είναι πολύ έντονο",
+    "translit": "أفتو إيني بولي إندونو",
+    "arabic": "هذا مكثف جداً"
+  },
+  {
+    "id": "r362",
+    "category": "intimacy",
+    "greek": "Μου αρέσει η ένταση",
+    "translit": "مو أريسي إي إنداسي",
+    "arabic": "تعجبني هذه القوة"
+  },
+  {
+    "id": "r363",
+    "category": "intimacy",
+    "greek": "Άλλαξε χέρι",
+    "translit": "ألاكسي خيري",
+    "arabic": "غيّر اليد"
+  },
+  {
+    "id": "r364",
+    "category": "intimacy",
+    "greek": "Χρησιμοποίησε τα δύο χέρια",
+    "translit": "خريسيموبييسي تا ذيو خريا",
+    "arabic": "استخدم كلتا اليدين"
+  },
+  {
+    "id": "r365",
+    "category": "intimacy",
+    "greek": "Πιο λιπαντικό παρακαλώ",
+    "translit": "بيو ليبانديكو باراكالو",
+    "arabic": "مزيد من المزلّق من فضلك"
+  },
+  {
+    "id": "r366",
+    "category": "intimacy",
+    "greek": "Μήπως σε ερεθίζει;",
+    "translit": "ميبوس سي إريثيزي؛",
+    "arabic": "هل يسبب لك تهيجاً؟"
+  },
+  {
+    "id": "r367",
+    "category": "intimacy",
+    "greek": "Ας το αφήσουμε για αργότερα",
+    "translit": "أس تو أفيسومي يا أروتيرا",
+    "arabic": "لنؤجله لوقت لاحق"
+  },
+  {
+    "id": "r368",
+    "category": "intimacy",
+    "greek": "Δεν έχω διάθεση τώρα",
+    "translit": "ذين إيخو ذياثيسي تورا",
+    "arabic": "ليس لديّ مزاج الآن"
+  },
+  {
+    "id": "r369",
+    "category": "intimacy",
+    "greek": "Το σέβομαι απόλυτα",
+    "translit": "تو سيفومه أبوليتا",
+    "arabic": "أحترم ذلك تماماً"
+  },
+  {
+    "id": "r370",
+    "category": "intimacy",
+    "greek": "Μπορούμε απλώς να αγκαλιαστούμε;",
+    "translit": "بورومي أبلوس نا أنكالياستومي؛",
+    "arabic": "هل يمكننا الاكتفاء بالعناق؟"
+  },
+  {
+    "id": "r371",
+    "category": "intimacy",
+    "greek": "Φυσικά, έλα εδώ",
+    "translit": "فيسيكا، إيلا إذو",
+    "arabic": "بالطبع، تعال إلى هنا"
+  },
+  {
+    "id": "r372",
+    "category": "intimacy",
+    "greek": "Μου αρέσει να με προσέχεις",
+    "translit": "مو أريسي نا مي بروسخيس",
+    "arabic": "يعجبني اهتمامك بي"
+  },
+  {
+    "id": "r373",
+    "category": "intimacy",
+    "greek": "Είσαι πολύ τρυφερός",
+    "translit": "إيسي بولي تريفيروس",
+    "arabic": "أنت حنون جداً"
+  },
+  {
+    "id": "r374",
+    "category": "intimacy",
+    "greek": "Είσαι πολύ τρυφερή",
+    "translit": "إيسي بولي تريفيري",
+    "arabic": "أنتِ حنونة جداً"
+  },
+  {
+    "id": "r375",
+    "category": "intimacy",
+    "greek": "Πες μου ξανά τι θέλεις",
+    "translit": "بيس مو كسانا تي ثيليس",
+    "arabic": "أخبرني مجدداً ماذا تريد"
+  },
+  {
+    "id": "r376",
+    "category": "intimacy",
+    "greek": "Επαναλάβετε πιο αργά",
+    "translit": "إيبانالافيتي بيو أرغا",
+    "arabic": "أعدها أبطأ"
+  },
+  {
+    "id": "r377",
+    "category": "intimacy",
+    "greek": "Μου αρέσει όταν μου μιλάς έτσι",
+    "translit": "مو أريسي أوتان مو ميلاس إتسي",
+    "arabic": "يعجبني عندما تتحدث معي هكذا"
+  },
+  {
+    "id": "r378",
+    "category": "intimacy",
+    "greek": "Πες το στα ελληνικά",
+    "translit": "بيس تو ستا إلينيكا",
+    "arabic": "قلها باليونانية"
+  },
+  {
+    "id": "r379",
+    "category": "intimacy",
+    "greek": "Πώς λέγεται αυτό στα ελληνικά;",
+    "translit": "بوس ليغيتي أفتو ستا إلينيكا؛",
+    "arabic": "كيف يُقال هذا باليونانية؟"
+  },
+  {
+    "id": "r380",
+    "category": "intimacy",
+    "greek": "Μαθαίνω μαζί σου",
+    "translit": "ماثينو مازي سو",
+    "arabic": "أتعلّم معك"
+  },
+  {
+    "id": "r381",
+    "category": "intimacy",
+    "greek": "Μην γελάς με την προφορά μου",
+    "translit": "مين غيلاس مي تين بروفورا مو",
+    "arabic": "لا تضحك على نطقي"
+  },
+  {
+    "id": "r382",
+    "category": "intimacy",
+    "greek": "Είναι χαριτωμένο",
+    "translit": "إيني خاريتومينو",
+    "arabic": "هذا لطيف"
+  },
+  {
+    "id": "r383",
+    "category": "intimacy",
+    "greek": "Κράτα το μυστικό μας",
+    "translit": "كراتا تو ميستيكو ماس",
+    "arabic": "احتفظ بسرّنا"
+  },
+  {
+    "id": "r384",
+    "category": "intimacy",
+    "greek": "Αυτό μένει ανάμεσά μας",
+    "translit": "أفتو ميني أناميسا ماس",
+    "arabic": "هذا يبقى بيننا"
+  },
+  {
+    "id": "r385",
+    "category": "intimacy",
+    "greek": "Εμπιστεύομαι απόλυτα",
+    "translit": "إمبيستيومي أبوليتا",
+    "arabic": "أثق بك تماماً"
+  },
+  {
+    "id": "r386",
+    "category": "intimacy",
+    "greek": "Νιώθω ασφαλής μαζί σου",
+    "translit": "نيوتو أسفاليس مازي سو",
+    "arabic": "أشعر بالأمان معك"
+  },
+  {
+    "id": "r387",
+    "category": "intimacy",
+    "greek": "Δεν υπάρχει πίεση",
+    "translit": "ذين إيبارخي بيسي",
+    "arabic": "لا يوجد أي ضغط"
+  },
+  {
+    "id": "r388",
+    "category": "intimacy",
+    "greek": "Όποτε είσαι έτοιμη",
+    "translit": "أوبوتي إيسي إتيمي",
+    "arabic": "متى ما كنتِ مستعدة"
+  },
+  {
+    "id": "r389",
+    "category": "intimacy",
+    "greek": "Όποτε είσαι έτοιμος",
+    "translit": "أوبوتي إيسي إتيموس",
+    "arabic": "متى ما كنت مستعداً"
+  },
+  {
+    "id": "r390",
+    "category": "intimacy",
+    "greek": "Ας κάνουμε ένα διάλειμμα για νερό",
+    "translit": "أس كانومي إينا ذياليمّا يا نيرو",
+    "arabic": "لنأخذ استراحة لشرب الماء"
+  },
+  {
+    "id": "r391",
+    "category": "intimacy",
+    "greek": "Μήπως χρειάζεσαι πετσέτα;",
+    "translit": "ميبوس خريازيسي بيتسيتا؛",
+    "arabic": "هل تحتاج إلى منشفة؟"
+  },
+  {
+    "id": "r392",
+    "category": "intimacy",
+    "greek": "Ας κλείσουμε το κινητό",
+    "translit": "أس كليسومي تو كينيتو",
+    "arabic": "لنغلق الهاتف"
+  },
+  {
+    "id": "r393",
+    "category": "intimacy",
+    "greek": "Βάλτο στο αθόρυβο",
+    "translit": "فالتو ستو أثوريفو",
+    "arabic": "ضعه على الصامت"
+  },
+  {
+    "id": "r394",
+    "category": "intimacy",
+    "greek": "Θέλω να σε αισθάνομαι ολόκληρο",
+    "translit": "ثيلو نا سي إسثانومي أولوكليـرو",
+    "arabic": "أريد أن أشعر بك كاملاً"
+  },
+  {
+    "id": "r395",
+    "category": "intimacy",
+    "greek": "Αγκάλιασέ με από πίσω",
+    "translit": "أنكالياسي مي أبو بيسو",
+    "arabic": "عانقني من الخلف"
+  },
+  {
+    "id": "r396",
+    "category": "intimacy",
+    "greek": "Κούμπωσε τα χέρια σου γύρω μου",
+    "translit": "كوبوسي تا خريا سو غيرو مو",
+    "arabic": "اطبق ذراعيك حولي"
+  },
+  {
+    "id": "r397",
+    "category": "intimacy",
+    "greek": "Πάρε με στο κρεβάτι σου",
+    "translit": "باري مي ستو كريفاتي سو",
+    "arabic": "خذني إلى سريرك"
+  },
+  {
+    "id": "r398",
+    "category": "intimacy",
+    "greek": "Θέλω να σε φιλήσω αργά",
+    "translit": "ثيلو نا سي فيليسو أرغا",
+    "arabic": "أريد أن أقبّلك ببطء"
+  },
+  {
+    "id": "r399",
+    "category": "intimacy",
+    "greek": "Φίλησε τις άκρες των δαχτύλων μου",
+    "translit": "فيليسي تيس أكريس تون ذاختيلون مو",
+    "arabic": "قبّل أطراف أصابعي"
+  },
+  {
+    "id": "r400",
+    "category": "intimacy",
+    "greek": "Φίλησε το σαγόνι μου",
+    "translit": "فيليسي تو ساغوني مو",
+    "arabic": "قبّل فكي"
+  },
+  {
+    "id": "r401",
+    "category": "intimacy",
+    "greek": "Φίλησε την κλείδα μου",
+    "translit": "فيليسي تين كليذا مو",
+    "arabic": "قبّل عظمة الترقوة لديّ"
+  },
+  {
+    "id": "r402",
+    "category": "intimacy",
+    "greek": "Φίλησε τα πλευρά μου",
+    "translit": "فيليسي تا بليفرا مو",
+    "arabic": "قبّل أضلاعي"
+  },
+  {
+    "id": "r403",
+    "category": "intimacy",
+    "greek": "Φίλησε τη μέση μου",
+    "translit": "فيليسي تي ميسي مو",
+    "arabic": "قبّل خصري"
+  },
+  {
+    "id": "r404",
+    "category": "intimacy",
+    "greek": "Φίλησε τους γοφούς μου",
+    "translit": "فيليسي توس غوفوس مو",
+    "arabic": "قبّل وركيّ"
+  },
+  {
+    "id": "r405",
+    "category": "intimacy",
+    "greek": "Χάιδεψε τα χείλη μου με τον αντίχειρα",
+    "translit": "خاذيبيسي تا خيلي مو مي تون أنديكثيرا",
+    "arabic": "داعب شفتيّ بإبهامك"
+  },
+  {
+    "id": "r406",
+    "category": "intimacy",
+    "greek": "Πέρασε τα δάχτυλα στα μαλλιά μου",
+    "translit": "بيراسي تا ذاختيلا ستا ماليا مو",
+    "arabic": "مرّر أصابعك في شعري"
+  },
+  {
+    "id": "r407",
+    "category": "intimacy",
+    "greek": "Κράτα το σαγόνι μου ψηλά",
+    "translit": "كراتا تو ساغوني مو بسلا",
+    "arabic": "ارفع ذقني بلطف"
+  },
+  {
+    "id": "r408",
+    "category": "intimacy",
+    "greek": "Μη με κοιτάς αλλού",
+    "translit": "مي مي كيتاس ألو",
+    "arabic": "لا تنظر في مكان آخر"
+  },
+  {
+    "id": "r409",
+    "category": "intimacy",
+    "greek": "Θέλω να σε βλέπω καθώς αναπνέεις",
+    "translit": "ثيلو نا سي فليبو كاثوس أنابنييس",
+    "arabic": "أريد أن أراك وأنت تتنفس"
+  },
+  {
+    "id": "r410",
+    "category": "intimacy",
+    "greek": "Ακούω την καρδιά σου",
+    "translit": "أكوؤ تين كارديا سو",
+    "arabic": "أسمع دقات قلبك"
+  },
+  {
+    "id": "r411",
+    "category": "intimacy",
+    "greek": "Πόσο γρήγορα χτυπάει",
+    "translit": "بوسو غريكورا ختيباي",
+    "arabic": "كم هو سريع نبضها"
+  },
+  {
+    "id": "r412",
+    "category": "intimacy",
+    "greek": "Μου αρέσει η ζέστη σου",
+    "translit": "مو أريسي إي زيستي سو",
+    "arabic": "يعجبني دفؤك"
+  },
+  {
+    "id": "r413",
+    "category": "intimacy",
+    "greek": "Έλα πιο κοντά στο αυτί μου",
+    "translit": "إيلا بيو كوندا ستو أفتي مو",
+    "arabic": "اقترب أكثر من أذني"
+  },
+  {
+    "id": "r414",
+    "category": "intimacy",
+    "greek": "Πες μου τι σου αρέσει πιο πολύ",
+    "translit": "بيس مو تي سو أريسي بيو بولي",
+    "arabic": "أخبرني بما يعجبك أكثر"
+  },
+  {
+    "id": "r415",
+    "category": "intimacy",
+    "greek": "Μου αρέσει η αφή σου",
+    "translit": "مو أريسي إي أفي سو",
+    "arabic": "يعجبني ملمسك"
+  },
+  {
+    "id": "r416",
+    "category": "intimacy",
+    "greek": "Μη σταματάς να με χαϊδεύεις",
+    "translit": "مين ستاماتاس نا مي خاذيفيس",
+    "arabic": "لا تتوقف عن مداعبتي"
+  },
+  {
+    "id": "r417",
+    "category": "intimacy",
+    "greek": "Κάνε το ξανά",
+    "translit": "كاني تو كسانا",
+    "arabic": "افعلها مرة أخرى"
+  },
+  {
+    "id": "r418",
+    "category": "intimacy",
+    "greek": "Λίγο πιο δεξιά",
+    "translit": "ليغو بيو ذيكسيا",
+    "arabic": "إلى اليمين قليلاً"
+  },
+  {
+    "id": "r419",
+    "category": "intimacy",
+    "greek": "Λίγο πιο αριστερά",
+    "translit": "ليغو بيو أريستيرا",
+    "arabic": "إلى اليسار قليلاً"
+  },
+  {
+    "id": "r420",
+    "category": "intimacy",
+    "greek": "Πιο κυκλικά",
+    "translit": "بيو كيكليكا",
+    "arabic": "بحركة دائرية أكثر"
+  },
+  {
+    "id": "r421",
+    "category": "intimacy",
+    "greek": "Πιο ρυθμικά",
+    "translit": "بيو ريثميكا",
+    "arabic": "بإيقاع أكثر"
+  },
+  {
+    "id": "r422",
+    "category": "intimacy",
+    "greek": "Κράτα αυτή τη γωνία",
+    "translit": "كراتا أفتي تي غونيا",
+    "arabic": "حافظ على هذه الزاوية"
+  },
+  {
+    "id": "r423",
+    "category": "intimacy",
+    "greek": "Θέλω να δοκιμάσουμε από το πλάι",
+    "translit": "ثيلو نا ذوكيماسومي أبو تو بلاي",
+    "arabic": "أريد أن نجرب من الجانب"
+  },
+  {
+    "id": "r424",
+    "category": "intimacy",
+    "greek": "Στάση κουταλιού",
+    "translit": "ستاسي كوتاليو",
+    "arabic": "وضعية الملعقة"
+  },
+  {
+    "id": "r425",
+    "category": "intimacy",
+    "greek": "Πρόσωπο με πρόσωπο",
+    "translit": "بروسوبو مي بروسوبو",
+    "arabic": "وجهاً لوجه"
+  },
+  {
+    "id": "r426",
+    "category": "intimacy",
+    "greek": "Μη βιάζεσαι να φύγεις",
+    "translit": "مين فيازيسي نا فيغيس",
+    "arabic": "لا تستعجل في المغادرة"
+  },
+  {
+    "id": "r427",
+    "category": "intimacy",
+    "greek": "Έχουμε όλο τον χρόνο",
+    "translit": "إيخومي أولو تون خرونو",
+    "arabic": "لدينا كل الوقت"
+  },
+  {
+    "id": "r428",
+    "category": "intimacy",
+    "greek": "Ας το κάνουμε αργά απόψε",
+    "translit": "أس تو كانومي أرغا أبوبسي",
+    "arabic": "لنفعله ببطء الليلة"
+  },
+  {
+    "id": "r429",
+    "category": "intimacy",
+    "greek": "Δεν χρειάζεται βιασύνη",
+    "translit": "ذين خريازيتي فياسيني",
+    "arabic": "لا داعي للعجلة"
+  },
+  {
+    "id": "r430",
+    "category": "intimacy",
+    "greek": "Είσαι όλη δική μου",
+    "translit": "إيسي أولي ذيكي مو",
+    "arabic": "أنتِ ملكي بالكامل"
+  },
+  {
+    "id": "r431",
+    "category": "intimacy",
+    "greek": "Είσαι όλος δικός μου",
+    "translit": "إيسي أولوس ذيكوس مو",
+    "arabic": "أنت ملكي بالكامل"
+  },
+  {
+    "id": "r432",
+    "category": "intimacy",
+    "greek": "Μου αρέσει να σε ακούω",
+    "translit": "مو أريسي نا سي أكوؤ",
+    "arabic": "يعجبني أن أسمعك"
+  },
+  {
+    "id": "r433",
+    "category": "intimacy",
+    "greek": "Συνέχισε ακριβώς έτσι",
+    "translit": "سينيخيسي أكريفوس إتسي",
+    "arabic": "استمر هكذا بالضبط"
+  },
+  {
+    "id": "r434",
+    "category": "intimacy",
+    "greek": "Πλησιάζω πολύ",
+    "translit": "بليسيازو بولي",
+    "arabic": "أقترب جداً"
+  },
+  {
+    "id": "r435",
+    "category": "intimacy",
+    "greek": "Μείνε μαζί μου μέχρι το τέλος",
+    "translit": "ميني مازي مو ميخري تو تيلوس",
+    "arabic": "ابقَ معي حتى النهاية"
+  },
+  {
+    "id": "r436",
+    "category": "intimacy",
+    "greek": "Μην με αφήσεις να πέσω",
+    "translit": "مين مي أفيسيس نا بيسو",
+    "arabic": "لا تدعني أقع"
+  },
+  {
+    "id": "r437",
+    "category": "intimacy",
+    "greek": "Πιάσε με σφιχτά",
+    "translit": "بياسي مي سفيختا",
+    "arabic": "أمسكني بقوة"
+  },
+  {
+    "id": "r438",
+    "category": "intimacy",
+    "greek": "Ανάπνευσε μέσα στο λαιμό μου",
+    "translit": "أنابنيفسي ميسا ستو ليمو مو",
+    "arabic": "تنفّس عند رقبتي"
+  },
+  {
+    "id": "r439",
+    "category": "intimacy",
+    "greek": "Αυτό ήταν απίστευτο",
+    "translit": "أفتو إيتان أبيستيفتو",
+    "arabic": "كان ذلك مذهلاً"
+  },
+  {
+    "id": "r440",
+    "category": "intimacy",
+    "greek": "Σε ευχαριστώ που είσαι εσύ",
+    "translit": "سي إفخاريستو بو إيسي إسي",
+    "arabic": "شكراً لأنك أنت"
+  },
+  {
+    "id": "r441",
+    "category": "intimacy",
+    "greek": "Θέλω να ξαναρχίσουμε",
+    "translit": "ثيلو نا كسانارخيسومي",
+    "arabic": "أريد أن نبدأ من جديد"
+  },
+  {
+    "id": "r442",
+    "category": "intimacy",
+    "greek": "Ας πιούμε λίγο νερό πρώτα",
+    "translit": "أس بيومي ليغو نيرو بروتا",
+    "arabic": "لنشرب قليلاً من الماء أولاً"
+  },
+  {
+    "id": "r443",
+    "category": "intimacy",
+    "greek": "Καληνύχτα, ζωή μου",
+    "translit": "كالينيختا، زوي مو",
+    "arabic": "تصبح على خير يا حياتي"
+  },
+  {
+    "id": "r444",
+    "category": "intimacy",
+    "greek": "Θέλω να σε νιώσω σε κάθε ανάσα",
+    "translit": "ثيلو نا سي نيوسو سي كاثي أناسا",
+    "arabic": "أريد أن أشعر بك في كل نفس"
+  },
+  {
+    "id": "r445",
+    "category": "intimacy",
+    "greek": "Πλησίασε το σώμα σου",
+    "translit": "بليسياسي تو سوما سو",
+    "arabic": "قرّب جسدك"
+  },
+  {
+    "id": "r446",
+    "category": "intimacy",
+    "greek": "Μη με αποφεύγεις",
+    "translit": "مي مي أبوفيفيس",
+    "arabic": "لا تتجنبني"
+  },
+  {
+    "id": "r447",
+    "category": "intimacy",
+    "greek": "Θέλω να σε φιλήσω ξανά",
+    "translit": "ثيلو نا سي فيليسو كسانا",
+    "arabic": "أريد أن أقبّلك مرة أخرى"
+  },
+  {
+    "id": "r448",
+    "category": "intimacy",
+    "greek": "Φίλησε τα βλέφαρά μου",
+    "translit": "فيليسي تا فليفارا مو",
+    "arabic": "قبّل جفوني"
+  },
+  {
+    "id": "r449",
+    "category": "intimacy",
+    "greek": "Φίλησε τους καρπούς μου",
+    "translit": "فيليسي توس كاربوس مو",
+    "arabic": "قبّل معصميّ"
+  },
+  {
+    "id": "r450",
+    "category": "intimacy",
+    "greek": "Φίλησε την πλάτη μου αργά",
+    "translit": "فيليسي تين بلاتي مو أرغا",
+    "arabic": "قبّل ظهري ببطء"
+  },
+  {
+    "id": "r451",
+    "category": "intimacy",
+    "greek": "Φίλησε τη σπονδυλική μου στήλη",
+    "translit": "فيليسي تي سبونديلـيكي مو ستيلي",
+    "arabic": "قبّل عمودي الفقري"
+  },
+  {
+    "id": "r452",
+    "category": "intimacy",
+    "greek": "Φίλησε τους γλουτούς μου",
+    "translit": "فيليسي توس غلوتوس مو",
+    "arabic": "قبّل أردافي"
+  },
+  {
+    "id": "r453",
+    "category": "intimacy",
+    "greek": "Φίλησε τις γάμπες μου",
+    "translit": "فيليسي تيس غامبيس مو",
+    "arabic": "قبّل ربلة ساقيّ"
+  },
+  {
+    "id": "r454",
+    "category": "intimacy",
+    "greek": "Χάιδεψε τα χέρια μου αργά",
+    "translit": "خاذيبيسي تا خريا مو أرغا",
+    "arabic": "داعب يديّ ببطء"
+  },
+  {
+    "id": "r455",
+    "category": "intimacy",
+    "greek": "Σφίξε τα δάχτυλά σου στα δικά μου",
+    "translit": "سفيكسي تا ذاختيلا سو ستا ذيكا مو",
+    "arabic": "اشبك أصابعك بأصابعي"
+  },
+  {
+    "id": "r456",
+    "category": "intimacy",
+    "greek": "Ακούμπησε το κεφάλι σου στο στήθος μου",
+    "translit": "أكوبيسي تو كيفالي سو ستو ستيثوس مو",
+    "arabic": "أسند رأسك إلى صدري"
+  },
+  {
+    "id": "r457",
+    "category": "intimacy",
+    "greek": "Θέλω να σε κρατήσω όλη νύχτα",
+    "translit": "ثيلو نا سي كراتيسو أولي نيختا",
+    "arabic": "أريد أن أحتضنك طوال الليل"
+  },
+  {
+    "id": "r458",
+    "category": "intimacy",
+    "greek": "Μην κουνιέσαι, απλώς μείνε",
+    "translit": "مين كونييسي، أبلوس ميني",
+    "arabic": "لا تتحرك، فقط ابقَ"
+  },
+  {
+    "id": "r459",
+    "category": "intimacy",
+    "greek": "Αυτή η σιωπή είναι όμορφη",
+    "translit": "أفتي إي سيوبي إيني أومورفي",
+    "arabic": "هذا الصمت جميل"
+  },
+  {
+    "id": "r460",
+    "category": "intimacy",
+    "greek": "Με ηρεμείς",
+    "translit": "مي إيريميس",
+    "arabic": "تهدّئني"
+  },
+  {
+    "id": "r461",
+    "category": "intimacy",
+    "greek": "Είσαι το καταφύγιό μου",
+    "translit": "إيسي تو كاتافيغيو مو",
+    "arabic": "أنت ملاذي"
+  },
+  {
+    "id": "r462",
+    "category": "intimacy",
+    "greek": "Δεν θέλω να είμαι πουθενά αλλού",
+    "translit": "ذين ثيلو نا إيمي بوثينا ألو",
+    "arabic": "لا أريد أن أكون في أي مكان آخر"
+  },
+  {
+    "id": "r463",
+    "category": "intimacy",
+    "greek": "Μου αρέσει η μυρωδιά του δέρματός σου",
+    "translit": "مو أريسي إي ميروذيا تو ذيرماتوس سو",
+    "arabic": "تعجبني رائحة بشرتك"
+  },
+  {
+    "id": "r464",
+    "category": "intimacy",
+    "greek": "Φοράς το αγαπημένο μου άρωμα",
+    "translit": "فوراس تو أغابيمينو مو أروما",
+    "arabic": "تضع عطري المفضل"
+  },
+  {
+    "id": "r465",
+    "category": "intimacy",
+    "greek": "Άσε τα φώτα χαμηλά",
+    "translit": "أسي تا فوتا خاملا",
+    "arabic": "اترك الأضواء خافتة"
+  },
+  {
+    "id": "r466",
+    "category": "intimacy",
+    "greek": "Ας κλείσουμε την τηλεόραση",
+    "translit": "أس كليسومي تين تيليوراسي",
+    "arabic": "لنطفئ التلفاز"
+  },
+  {
+    "id": "r467",
+    "category": "intimacy",
+    "greek": "Πάμε στο υπνοδωμάτιο",
+    "translit": "بامي ستو إيبنوذوماتيو",
+    "arabic": "لنذهب إلى غرفة النوم"
+  },
+  {
+    "id": "r468",
+    "category": "intimacy",
+    "greek": "Άνοιξε το πάπλωμα",
+    "translit": "أنيكسي تو بابلـوما",
+    "arabic": "افتح اللحاف"
+  },
+  {
+    "id": "r469",
+    "category": "intimacy",
+    "greek": "Μπες κάτω από τα σεντόνια",
+    "translit": "بيس كاتو أبو تا سيندونيا",
+    "arabic": "ادخل تحت الملاءات"
+  },
+  {
+    "id": "r470",
+    "category": "intimacy",
+    "greek": "Θέλω να ζεσταθώ",
+    "translit": "ثيلو نا زيستاثو",
+    "arabic": "أريد أن أدفأ"
+  },
+  {
+    "id": "r471",
+    "category": "intimacy",
+    "greek": "Έχεις κρύα χέρια",
+    "translit": "إيخيس كريقيا خريا",
+    "arabic": "يداك باردتان"
+  },
+  {
+    "id": "r472",
+    "category": "intimacy",
+    "greek": "Θα τα ζεστάνω εγώ",
+    "translit": "ثا تا زيستانو إغو",
+    "arabic": "سأدفئهما أنا"
+  },
+  {
+    "id": "r473",
+    "category": "intimacy",
+    "greek": "Πώς ήταν η μέρα σου σήμερα;",
+    "translit": "بوس إيتان إي ميرا سو سيميرا؛",
+    "arabic": "كيف كان يومك اليوم؟"
+  },
+  {
+    "id": "r474",
+    "category": "intimacy",
+    "greek": "Άφησε τα προβλήματα έξω",
+    "translit": "أفيسي تا بروفليماتا إكسو",
+    "arabic": "اترك المشاكل في الخارج"
+  },
+  {
+    "id": "r475",
+    "category": "intimacy",
+    "greek": "Σήμερα ανήκουμε ο ένας στον άλλον",
+    "translit": "سيميرا أنيكومي أو إيناس ستون ألون",
+    "arabic": "اليوم نحن لبعضنا البعض"
+  },
+  {
+    "id": "r476",
+    "category": "intimacy",
+    "greek": "Θέλω να σε κάνω να χαμογελάσεις",
+    "translit": "ثيلو نا سي كانو نا خاموغيلاسيس",
+    "arabic": "أريد أن أجعلك تبتسم"
+  },
+  {
+    "id": "r477",
+    "category": "intimacy",
+    "greek": "Μη σκέφτεσαι τίποτα τώρα",
+    "translit": "مي سكيفتيسي تيبوتا تورا",
+    "arabic": "لا تفكّر في أي شيء الآن"
+  },
+  {
+    "id": "r478",
+    "category": "intimacy",
+    "greek": "Απλώς απόλαυσέ το",
+    "translit": "أبلوس أبولافسي تو",
+    "arabic": "فقط استمتع به"
+  },
+  {
+    "id": "r479",
+    "category": "intimacy",
+    "greek": "Είμαι έτοιμος για ό,τι θέλεις",
+    "translit": "إيمي إتيموس يا أوتي ثيليس",
+    "arabic": "أنا مستعد لكل ما تريد"
+  },
+  {
+    "id": "r480",
+    "category": "intimacy",
+    "greek": "Είμαι έτοιμη για ό,τι θέλεις",
+    "translit": "إيمي إتيمي يا أوتي ثيليس",
+    "arabic": "أنا مستعدة لكل ما تريدين"
+  },
+  {
+    "id": "r481",
+    "category": "intimacy",
+    "greek": "Πες μου αν χρειάζεσαι παύση",
+    "translit": "بيس مو أن خريازيسي بافسي",
+    "arabic": "أخبرني إن كنت تحتاج إلى توقف"
+  },
+  {
+    "id": "r482",
+    "category": "intimacy",
+    "greek": "Είμαστε καλά έτσι",
+    "translit": "إيماستي كالا إتسي",
+    "arabic": "نحن بخير هكذا"
+  },
+  {
+    "id": "r483",
+    "category": "intimacy",
+    "greek": "Αυτό είναι το αγαπημένο μου μέρος",
+    "translit": "أفتو إيني تو أغابيمينو مو ميروس",
+    "arabic": "هذا مكاني المفضل"
+  },
+  {
+    "id": "r484",
+    "category": "intimacy",
+    "greek": "Δεν θέλω να τελειώσει ποτέ",
+    "translit": "ذين ثيلو نا تيليوسي بوتيه",
+    "arabic": "لا أريد أن ينتهي أبداً"
+  },
+  {
+    "id": "r485",
+    "category": "intimacy",
+    "greek": "Κράτα με κοντά σου",
+    "translit": "كراتا مي كوندا سو",
+    "arabic": "أبقني قريباً منك"
+  },
+  {
+    "id": "r486",
+    "category": "intimacy",
+    "greek": "Θέλω να σε ξαναδώ αύριο",
+    "translit": "ثيلو نا سي كساناذو أفتريو",
+    "arabic": "أريد أن أراك مجدداً غداً"
+  },
+  {
+    "id": "r487",
+    "category": "intimacy",
+    "greek": "Μου λείπεις ήδη",
+    "translit": "مو ليبيس إيذي",
+    "arabic": "أشتاق إليك بالفعل"
+  },
+  {
+    "id": "r488",
+    "category": "intimacy",
+    "greek": "Ένα τελευταίο φιλί",
+    "translit": "إينا تيليفتيو فيلي",
+    "arabic": "قبلة أخيرة"
+  },
+  {
+    "id": "r489",
+    "category": "intimacy",
+    "greek": "Σκέφτομαι εσένα πριν κοιμηθώ",
+    "translit": "سكيفتومي إسينا برين كيميثو",
+    "arabic": "أفكر فيك قبل أن أنام"
+  },
+  {
+    "id": "r490",
+    "category": "intimacy",
+    "greek": "Όνειρα γεμάτα αγάπη",
+    "translit": "أونيرا غيماتا أغابي",
+    "arabic": "أحلام مليئة بالحب"
+  },
+  {
+    "id": "r491",
+    "category": "intimacy",
+    "greek": "Θα είμαστε πάντα μαζί",
+    "translit": "ثا إيماستي باندا مازي",
+    "arabic": "سنكون معاً دائماً"
+  },
+  {
+    "id": "r492",
+    "category": "intimacy",
+    "greek": "Εσύ είσαι η επιλογή μου",
+    "translit": "إسي إيسي إي إيبيلوغي مو",
+    "arabic": "أنت اختياري"
+  },
+  {
+    "id": "r493",
+    "category": "intimacy",
+    "greek": "Τέλος για απόψε",
+    "translit": "تيلوس يا أبوبسي",
+    "arabic": "يكفي لهذه الليلة"
+  },
+  {
+    "id": "r494",
+    "category": "intimacy",
+    "greek": "Θέλω να σε εκπλήξω απόψε",
+    "translit": "ثيلو نا سي إيكبليكسو أبوبسي",
+    "arabic": "أريد أن أفاجئك الليلة"
+  },
+  {
+    "id": "r495",
+    "category": "intimacy",
+    "greek": "Έκλεισα ένα δωμάτιο για τους δυο μας",
+    "translit": "إيكليسا إينا ذوماتيو يا توس ذيو ماس",
+    "arabic": "حجزت غرفة لنا وحدنا"
+  },
+  {
+    "id": "r496",
+    "category": "intimacy",
+    "greek": "Ας κάνουμε ένα Σαββατοκύριακο μόνο οι δυο μας",
+    "translit": "أس كانومي إينا سافاتوكيرياكو مونو إي ذيو ماس",
+    "arabic": "لنستمتع بعطلة نهاية أسبوع لنا فقط"
+  },
+  {
+    "id": "r497",
+    "category": "intimacy",
+    "greek": "Σου έφερα κρασί",
+    "translit": "سو إيفرا كراسي",
+    "arabic": "أحضرت لك نبيذاً"
+  },
+  {
+    "id": "r498",
+    "category": "intimacy",
+    "greek": "Σου έφερα φράουλες και σοκολάτα",
+    "translit": "سو إيفرا فراوليس كي سوكولاتا",
+    "arabic": "أحضرت لك فراولة وشوكولاتة"
+  },
+  {
+    "id": "r499",
+    "category": "intimacy",
+    "greek": "Φόρεσε τη μεταξωτή ρόμπα σου",
+    "translit": "فوريسي تي ميتاكسوتي رومبا سو",
+    "arabic": "ارتدِ روبك الحريري"
+  },
+  {
+    "id": "r500",
+    "category": "intimacy",
+    "greek": "Μου αρέσει ο τρόπος που περπατάς",
+    "translit": "مو أريسي أو تروبوس بو بيرباتاس",
+    "arabic": "يعجبني أسلوب مشيك"
+  },
+  {
+    "id": "r501",
+    "category": "intimacy",
+    "greek": "Πλησίασε με αργά βήματα",
+    "translit": "بليسياسي مي أرغا فيماتا",
+    "arabic": "اقترب بخطوات بطيئة"
+  },
+  {
+    "id": "r502",
+    "category": "intimacy",
+    "greek": "Κράτα με από το σαγόνι",
+    "translit": "كراتا مي أبو تو ساغوني",
+    "arabic": "أمسكني من ذقني"
+  },
+  {
+    "id": "r503",
+    "category": "intimacy",
+    "greek": "Φίλησέ με σαν την πρώτη φορά",
+    "translit": "فيليسي مي سان تين بروتي فورا",
+    "arabic": "قبّلني كأول مرة"
+  },
+  {
+    "id": "r504",
+    "category": "intimacy",
+    "greek": "Θέλω να σε αισθανθώ πάνω στο δέρμα μου",
+    "translit": "ثيلو نا سي إسثانثو بانو ستو ذيرما مو",
+    "arabic": "أريد أن أشعر بك على بشرتي"
+  },
+  {
+    "id": "r505",
+    "category": "intimacy",
+    "greek": "Ας βγάλουμε τα κοσμήματα",
+    "translit": "أس فغالومي تا كوزمـيماتا",
+    "arabic": "لنخلع المجوهرات"
+  },
+  {
+    "id": "r506",
+    "category": "intimacy",
+    "greek": "Βγάλε το ρολόι σου",
+    "translit": "فغالي تو رولوي سو",
+    "arabic": "اخلع ساعتك"
+  },
+  {
+    "id": "r507",
+    "category": "intimacy",
+    "greek": "Βγάλε τα γυαλιά σου",
+    "translit": "فغالي تا غياليا سو",
+    "arabic": "اخلع نظارتك"
+  },
+  {
+    "id": "r508",
+    "category": "intimacy",
+    "greek": "Ας ξαπλώσουμε στο χαλί",
+    "translit": "أس كسابلسومي ستو خالي",
+    "arabic": "لنستلقِ على السجادة"
+  },
+  {
+    "id": "r509",
+    "category": "intimacy",
+    "greek": "Φέρε μια κουβέρτα εδώ",
+    "translit": "فيري ميا كوفيرتا إذو",
+    "arabic": "أحضر بطانية إلى هنا"
+  },
+  {
+    "id": "r510",
+    "category": "intimacy",
+    "greek": "Μου αρέσει το βλέμμα σου όταν θυμώνεις λίγο",
+    "translit": "مو أريسي تو فليما سو أوتان ثيمونيس ليغو",
+    "arabic": "تعجبني نظرتك عندما تغضب قليلاً"
+  },
+  {
+    "id": "r511",
+    "category": "intimacy",
+    "greek": "Μην κάνεις τον δύσκολο",
+    "translit": "مين كانيس تون ذيسكولو",
+    "arabic": "لا تتصنّع الصعوبة"
+  },
+  {
+    "id": "r512",
+    "category": "intimacy",
+    "greek": "Ξέρω ότι το θέλεις",
+    "translit": "كسيـرو أوتي تو ثيليس",
+    "arabic": "أعلم أنك تريده"
+  },
+  {
+    "id": "r513",
+    "category": "intimacy",
+    "greek": "Παραδέξου το",
+    "translit": "باراذيكسو تو",
+    "arabic": "اعترف بذلك"
+  },
+  {
+    "id": "r514",
+    "category": "intimacy",
+    "greek": "Δεν μπορώ να σου αντισταθώ",
+    "translit": "ذين بورو نا سو أندისტاثو",
+    "arabic": "لا أستطيع مقاومتك"
+  },
+  {
+    "id": "r515",
+    "category": "intimacy",
+    "greek": "Μου κλέβεις το μυαλό",
+    "translit": "مو كليفيس تو ميالو",
+    "arabic": "تسرق عقلي"
+  },
+  {
+    "id": "r516",
+    "category": "intimacy",
+    "greek": "Θέλω να δοκιμάσουμε κάτι τολμηρό",
+    "translit": "ثيلو نا ذوكيماسومي كاتي تولميرو",
+    "arabic": "أريد أن نجرب شيئاً جريئاً"
+  },
+  {
+    "id": "r517",
+    "category": "intimacy",
+    "greek": "Πώς σου φαίνεται αυτός ο ρόλος;",
+    "translit": "بوس سو فينيتي أفتوس أو رولوس؛",
+    "arabic": "كيف يبدو لك هذا الدور؟"
+  },
+  {
+    "id": "r518",
+    "category": "intimacy",
+    "greek": "Κάνε ό,τι σου πω",
+    "translit": "كاني أوتي سو بو",
+    "arabic": "افعل ما أقوله لك"
+  },
+  {
+    "id": "r519",
+    "category": "intimacy",
+    "greek": "Δώσε μου εντολές",
+    "translit": "ذوسي مي إندوليس",
+    "arabic": "أعطني أوامر"
+  },
+  {
+    "id": "r520",
+    "category": "intimacy",
+    "greek": "Μείνε γονατιστός",
+    "translit": "ميني غوناتისტوس",
+    "arabic": "ابقَ راكعاً"
+  },
+  {
+    "id": "r521",
+    "category": "intimacy",
+    "greek": "Στάσου όρθιος μπροστά μου",
+    "translit": "ستاسو أرثيوس مبروستا مو",
+    "arabic": "قف منتصباً أمامي"
+  },
+  {
+    "id": "r522",
+    "category": "intimacy",
+    "greek": "Κράτα τα χέρια μου ψηλά",
+    "translit": "كراتا تا خريا مو بسلا",
+    "arabic": "أمسك يديّ عالياً"
+  },
+  {
+    "id": "r523",
+    "category": "intimacy",
+    "greek": "Μη με δένεις πολύ σφιχτά",
+    "translit": "مي مي ذينيس بولي سفيختا",
+    "arabic": "لا تقيّدني بقوة شديدة"
+  },
+  {
+    "id": "r524",
+    "category": "intimacy",
+    "greek": "Αυτό είναι ασφαλές;",
+    "translit": "أفتو إيني أسفاليس؛",
+    "arabic": "هل هذا آمن؟"
+  },
+  {
+    "id": "r525",
+    "category": "intimacy",
+    "greek": "Έχουμε κωδικό ασφαλείας",
+    "translit": "إيخومي كوذيكو أسفالياس",
+    "arabic": "لدينا كلمة أمان"
+  },
+  {
+    "id": "r526",
+    "category": "intimacy",
+    "greek": "Μου αρέσει η αυτοπεποίθησή σου",
+    "translit": "مو أريسي إي أفتوبيبيثيسي سو",
+    "arabic": "تعجبني ثقتك بنفسك"
+  },
+  {
+    "id": "r527",
+    "category": "intimacy",
+    "greek": "Είσαι ο πιο ελκυστικός σύντροφος",
+    "translit": "إيسي أو بيو إلكستيكوس سينتروفوس",
+    "arabic": "أنت الشريك الأكثر جاذبية"
+  },
+  {
+    "id": "r528",
+    "category": "intimacy",
+    "greek": "Θέλω να σε φιλήσω σε όλη τη διαδρομή",
+    "translit": "ثيلو نا سي فيليسو سي أولي تي ذياذرومي",
+    "arabic": "أريد أن أقبّلك طوال الطريق"
+  },
+  {
+    "id": "r529",
+    "category": "intimacy",
+    "greek": "Ας μην περιμένουμε να φτάσουμε",
+    "translit": "أس مين بيريمينومي نا فتاسومي",
+    "arabic": "لننتظر حتى نصل"
+  },
+  {
+    "id": "r530",
+    "category": "intimacy",
+    "greek": "Κοίτα γύρω αν υπάρχει κανείς",
+    "translit": "كيتا غيرو أن إيبارخي كانيس",
+    "arabic": "انظر حولك إن كان هناك أحد"
+  },
+  {
+    "id": "r531",
+    "category": "intimacy",
+    "greek": "Είμαστε εντελώς μόνοι",
+    "translit": "إيماستي إنديلوس موني",
+    "arabic": "نحن وحدنا تماماً"
+  },
+  {
+    "id": "r532",
+    "category": "intimacy",
+    "greek": "Μου αρέσει η περιπέτεια μαζί σου",
+    "translit": "مو أريسي إي بيريبيتيا مازي سو",
+    "arabic": "تعجبني المغامرة معك"
+  },
+  {
+    "id": "r533",
+    "category": "intimacy",
+    "greek": "Ας δοκιμάσουμε κάτι καινούργιο σήμερα",
+    "translit": "أس ذوكيماسومي كاتي كينورغيو سيميرا",
+    "arabic": "لنجرب شيئاً جديداً اليوم"
+  },
+  {
+    "id": "r534",
+    "category": "intimacy",
+    "greek": "Πώς ένιωσες με αυτό;",
+    "translit": "بوس إنيوسيس مي أفتو؛",
+    "arabic": "كيف شعرت حيال ذلك؟"
+  },
+  {
+    "id": "r535",
+    "category": "intimacy",
+    "greek": "Θέλεις να το ξανακάνουμε αύριο;",
+    "translit": "ثيليس نا تو كساناكانومي أفتريو؛",
+    "arabic": "هل تريد أن نعيده غداً؟"
+  },
+  {
+    "id": "r536",
+    "category": "intimacy",
+    "greek": "Μου άρεσε πολύ η αντίδρασή σου",
+    "translit": "مو أريسي بولي إي أنديدراسي سو",
+    "arabic": "أعجبني جداً رد فعلك"
+  },
+  {
+    "id": "r537",
+    "category": "intimacy",
+    "greek": "Είσαι μοναδικός στον κόσμο",
+    "translit": "إيسي موناذيكوس ستون كوزمو",
+    "arabic": "أنت فريد في العالم"
+  },
+  {
+    "id": "r538",
+    "category": "intimacy",
+    "greek": "Είσαι μοναδική στον κόσμο",
+    "translit": "إيسي موناذيكي ستون كوزمو",
+    "arabic": "أنتِ فريدة في العالم"
+  },
+  {
+    "id": "r539",
+    "category": "intimacy",
+    "greek": "Δεν σε αλλάζω με τίποτα",
+    "translit": "ذين سي ألازو مي تيبوتا",
+    "arabic": "لا أستبدلك بأي شيء"
+  },
+  {
+    "id": "r540",
+    "category": "intimacy",
+    "greek": "Κάθε στιγμή μαζί σου είναι δώρο",
+    "translit": "كاثي ستيغمي مازي سو إيني ذورو",
+    "arabic": "كل لحظة معك هدية"
+  },
+  {
+    "id": "r541",
+    "category": "intimacy",
+    "greek": "Ας φτιάξουμε πρωινό μαζί",
+    "translit": "أس فتياكسومي بروينو مازي",
+    "arabic": "لنحضّر الفطور معاً"
+  },
+  {
+    "id": "r542",
+    "category": "intimacy",
+    "greek": "Θέλω να σε βλέπω να χαμογελάς",
+    "translit": "ثيلو نا سي فليبو نا خاموغيلاس",
+    "arabic": "أريد أن أراك تبتسم"
+  },
+  {
+    "id": "r543",
+    "category": "intimacy",
+    "greek": "Συνεχίζουμε όποτε θέλεις",
+    "translit": "سينيخيزومي أوبوتي ثيليس",
+    "arabic": "نستمر متى شئت"
+  }
+]

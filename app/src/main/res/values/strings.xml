@@ -1,0 +1,102 @@
+<resources>
+    <string name="app_name">تعلم اليونانية</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_alphabet">الأبجدية</string>
+    <string name="nav_vocab">المفردات</string>
+    <string name="nav_grammar">القواعد</string>
+    <string name="nav_dialogues">الحوارات</string>
+    <string name="nav_romance">الرومانسية</string>
+    <string name="nav_quiz">اختبار سريع</string>
+    <string name="nav_work">العمل والحدادة</string>
+    <string name="nav_daily_review">المراجعة اليومية</string>
+
+    <string name="home_subtitle">طريقك الممتع لتعلّم اليونانية من الصفر</string>
+    <string name="stat_learned_words">الكلمات المحفوظة</string>
+    <string name="stat_completed_dialogues">الحوارات المكتملة</string>
+    <string name="stat_streak">سلسلة التعلّم اليومية</string>
+    <string name="stat_streak_days">أيام</string>
+    <string name="stat_keep_going">استمر في التقدّم الرائع!</string>
+    <string name="stat_best_score">أعلى نتيجة في الاختبار</string>
+    <string name="stat_quizzes_taken">عدد الاختبارات: %1$d</string>
+    <string name="section_quick_path">المسار التعليمي السريع</string>
+
+    <string name="alphabet_title">الأبجدية اليونانية</string>
+    <string name="alphabet_subtitle">24 حرفاً أساسياً مع النطق الصوتي والأمثلة</string>
+    <string name="alphabet_filter_all">الكل (24)</string>
+    <string name="alphabet_filter_vowels">حروف العلة</string>
+    <string name="alphabet_filter_consonants">الحروف الساكنة</string>
+
+    <string name="vocab_title">المفردات والعبارات</string>
+    <string name="vocab_subtitle">بطاقات تعليمية تفاعلية مع النطق الصوتي</string>
+    <string name="vocab_filter_all">الكل</string>
+    <string name="vocab_filter_unlearned">غير محفوظة</string>
+    <string name="vocab_filter_learned">محفوظة</string>
+    <string name="vocab_tap_to_flip">اضغط لقلب البطاقة وإظهار المعنى</string>
+    <string name="vocab_mark_learned">تحديد كمحفوظة</string>
+    <string name="vocab_learned">محفوظة ✓</string>
+    <string name="vocab_listen">استمع للنطق</string>
+    <string name="vocab_empty_learned">لم تحفظ أي كلمة في هذا القسم بعد. اضغط على «تحديد كمحفوظة» لتتبع تقدمك!</string>
+    <string name="vocab_empty_unlearned">أحسنت! حفظت جميع الكلمات في هذا القسم.</string>
+
+    <string name="grammar_title">القواعد الأساسية المبسطة</string>
+    <string name="grammar_subtitle">شروحات واضحة بالعربية مع أمثلة يونانية منطوقة صوتياً لتأسيس فهم سليم للغة.</string>
+
+    <string name="dialogues_title">حوارات يومية مسموعة</string>
+    <string name="dialogues_subtitle">استمع إلى محادثات واقعية من الحياة اليومية في اليونان، شغّل كل جملة على حدة أو استمع للحوار كاملاً بالترتيب.</string>
+    <string name="dialogue_play_all">تشغيل الحوار كاملاً</string>
+    <string name="dialogue_stop">إيقاف التشغيل</string>
+    <string name="dialogue_mark_complete">تحديد كمكتمل</string>
+    <string name="dialogue_completed">مكتمل ✓</string>
+    <string name="dialogue_toast_complete">رائع! تم تحديد الحوار كمكتمل.</string>
+
+    <string name="romance_title">الرومانسية والحياة الزوجية</string>
+    <string name="romance_subtitle">أجمل العبارات والمشاعر للتحدث مع شريك حياتك باليونانية بكل حب ولطف.</string>
+    <string name="romance_favorites_count">المفضلة: %1$d</string>
+    <string name="romance_toast_fav_added">تمت إضافة العبارة إلى المفضلة.</string>
+    <string name="romance_empty_fav">لا توجد عبارات في المفضلة بعد. اضغط على القلب لحفظ عباراتك المفضلة.</string>
+
+    <string name="work_title">العمل وحدادة المعمار</string>
+    <string name="work_subtitle">دليلك الشامل لمفردات وجمل موقع البناء، تسليح الحديد، الأدوات، المخططات، والسلامة المهنية مع النطق الصوتي.</string>
+    <string name="work_search_hint">ابحث بالعربية أو اليونانية (مثل: كانات، خوذة، Φ12)...</string>
+    <string name="work_favorites_count">المحفوظة: %1$d</string>
+    <string name="work_toast_fav_added">تم حفظ المصطلح في قائمة العمل.</string>
+    <string name="work_empty_fav">لا توجد مصطلحات محفوظة بعد. اضغط على أيقونة الحفظ لإضافة عباراتك اليومية في الموقع.</string>
+    <string name="work_empty_search">لا توجد نتائج مطابقة لبحثك. جرّب كلمة أخرى.</string>
+    <string name="work_badge_sentence">جملة موقع</string>
+    <string name="work_badge_term">مصطلح</string>
+    <string name="work_clear_search">مسح البحث</string>
+    <string name="cd_save_work_item">حفظ في مصطلحات العمل</string>
+    <string name="cd_remove_work_item">إزالة من مصطلحات العمل</string>
+
+    <string name="quiz_title">اختبار سريع في اللغة اليونانية</string>
+    <string name="quiz_subtitle">اختبر معرفتك بـ 8 أسئلة متنوعة تشمل الحروف، المفردات، القواعد، ومصطلحات العمل وحدادة المعمار.</string>
+    <string name="quiz_start_all">ابدأ الاختبار الشامل</string>
+    <string name="quiz_start_alphabet">الحروف فقط</string>
+    <string name="quiz_start_grammar">القواعد فقط</string>
+    <string name="quiz_start_work">العمل والحدادة فقط</string>
+    <string name="quiz_question_counter">السؤال %1$d من %2$d</string>
+    <string name="quiz_score_label">النتيجة: %1$d</string>
+    <string name="quiz_next">السؤال التالي</string>
+    <string name="quiz_show_result">عرض النتيجة</string>
+    <string name="quiz_correct">إجابة صحيحة!</string>
+    <string name="quiz_wrong">إجابة غير صحيحة</string>
+    <string name="quiz_result_title">انتهى الاختبار!</string>
+    <string name="quiz_retry">إعادة الاختبار</string>
+    <string name="quiz_back_to_modes">اختيار نوع آخر</string>
+    <string name="quiz_new_best">رقم قياسي جديد!</string>
+
+    <string name="tts_unavailable">عذراً، جهازك لا يدعم النطق الصوتي باليونانية حالياً.</string>
+    <string name="tts_fallback_notice">تم استخدام النطق الافتراضي لعدم تثبيت حزمة الصوت اليوناني.</string>
+    <string name="cd_back">رجوع</string>
+    <string name="cd_speak">استمع للنطق</string>
+    <string name="cd_favorite">إضافة إلى المفضلة</string>
+    <string name="cd_unfavorite">إزالة من المفضلة</string>
+    <string name="cd_hero_banner">منظر بانورامي لجزيرة سانتوريني وبحر إيجه</string>
+    <string name="cd_romance_banner">غروب شمس رومانسي على شرفة يونانية</string>
+    <string name="cd_cafe_banner">طاولة مقهى يوناني مع قهوة وماء</string>
+    <string name="cd_quiz_trophy">إكليل غار ذهبي يرمز للتميز</string>
+    <string name="cd_flip_card">قلب البطاقة</string>
+    <string name="cd_learned_toggle">تبديل حالة الحفظ</string>
+    <string name="cd_play_line">تشغيل الجملة</string>
+    <string name="cd_play_dialogue">تشغيل الحوار كاملاً</string>
+</resources>

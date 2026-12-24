@@ -1,0 +1,6 @@
+{
+  "name": "تعلم اليونانية",
+  "description": "تطبيق عربي تفاعلي لتعلّم اللغة اليونانية: الأبجدية، المفردات، القواعد، الحوارات المسموعة، عبارات الرومانسية والحياة الزوجية، والاختبارات السريعة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
