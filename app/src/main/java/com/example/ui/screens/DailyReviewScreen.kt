@@ -27,7 +27,7 @@ private data class ReviewCard(
 @Composable
 fun DailyReviewScreen(onSpeak: (String) -> Unit, modifier: Modifier = Modifier) {
     val dailyCards = remember {
-        val seed = java.time.LocalDate.now().toEpochDay().toInt()
+        val seed = java.time.LocalDate.now().toEpochDay().
         val work = WorkData.items.filter { it.isSentence }.shuffled(java.util.Random(seed)).take(12)
             .map { ReviewCard(it.id, "الإنشاءات والهندسة", it.greek, it.translit, it.arabic) }
         val vocab = VocabData.items.shuffled(java.util.Random(seed + 11)).take(6)
