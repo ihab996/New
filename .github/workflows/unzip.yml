@@ -15,18 +15,30 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Extract ZIP
+      - name: Find and Extract ZIP
         run: |
+          ZIP_FILE=$(find . -type f -iname "*.zip" -not -path "./.git/*" | head -n 1)
+
+          if [ -z "$ZIP_FILE" ]; then
+            echo "ERROR: No ZIP file found!"
+            exit 1
+          fi
+
+          echo "Found ZIP: $ZIP_FILE"
+
           mkdir extracted
-          unzip -o greek-learn-expanded-updated.zip -d extracted
+          unzip -o "$ZIP_FILE" -d extracted
+
           cp -a extracted/. .
           rm -rf extracted
-          rm greek-learn-expanded-updated.zip
+          rm -f "$ZIP_FILE"
 
       - name: Commit extracted files
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
           git add -A
           git commit -m "Extract Android project" || echo "No changes"
           git push
+          
